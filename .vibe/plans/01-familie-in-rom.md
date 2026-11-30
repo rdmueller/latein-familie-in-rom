@@ -234,10 +234,10 @@ Lernende im 1. und 2. Lateinjahr begleiten die (erfundene) Familie des Mārcus C
 - [x] Seite familie/familia bauen: familia-Schaubild, Hausplan 1, Vergleich mit Familien heute.
 - [x] Seite familie/patron bauen: Hausplan 2, salutatio, Patron und Klient, Stände, Kapitel-Rückblick.
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
-- [ ] Seite `tag-in-rom/zahlen` mit Bögen-SVG und Datendatei `zahlen.yaml` (generated).
-- [ ] Seite `tag-in-rom/alltag` mit Stadtplan 2 (Thermen) und Kapitel-Rückblick.
-- [ ] Seite `familie/familia` mit familia-Schaubild und Hausplan 1.
-- [ ] Seite `familie/patron` mit Hausplan 2 und Kapitel-Rückblick.
+- [x] (skipped: doppelt: von Hand eingetragen, ersetzt durch die Seitenaufgabe aus plan add) Seite `tag-in-rom/zahlen` mit Bögen-SVG und Datendatei `zahlen.yaml` (generated).
+- [x] (skipped: doppelt: von Hand eingetragen, ersetzt durch die Seitenaufgabe aus plan add) Seite `tag-in-rom/alltag` mit Stadtplan 2 (Thermen) und Kapitel-Rückblick.
+- [x] (skipped: doppelt: von Hand eingetragen, ersetzt durch die Seitenaufgabe aus plan add) Seite `familie/familia` mit familia-Schaubild und Hausplan 1.
+- [x] (skipped: doppelt: von Hand eingetragen, ersetzt durch die Seitenaufgabe aus plan add) Seite `familie/patron` mit Hausplan 2 und Kapitel-Rückblick.
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
