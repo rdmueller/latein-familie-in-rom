@@ -285,6 +285,29 @@ Lernende im 1. und 2. Lateinjahr begleiten die (erfundene) Familie des Mārcus C
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title:
+  de: Eine Familie in Rom
+subject: latein
+grades: [6, 7, 8]
+summary:
+  de: >-
+    Du begleitest die erfundene Familie des Mārcus Cornēlius durch Rom um 110 n. Chr.: zu Forum, Kapitol und
+    Amphitheater, in die Thermen und in ihr Haus. Du liest und schreibst römische Zahlen, lernst die römische familia
+    und Patron und Klient kennen und vergleichst das Leben damals mit deinem Leben heute.
+url: https://rdmueller.github.io/latein-familie-in-rom/
+strand: latein/antike-kultur
+creator:
+  name: Ralf D. Müller
+  url: https://github.com/rdmueller
+keywords: [römischer Alltag, römische Familie, römische Zahlen, Patron und Klient, Stadt Rom, Kolosseum, Forum Romanum, Latein Klasse 6]
+source: https://github.com/rdmueller/latein-familie-in-rom
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
 ```
 
 ## Retrospective
