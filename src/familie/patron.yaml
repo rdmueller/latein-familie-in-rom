@@ -68,14 +68,14 @@ blocks:
 
           **Die Stände:** In der frühen Zeit Roms gab es zwei Stände. Die *patriciī* waren alte Adelsfamilien, die
           *plēbs* waren alle anderen Bürger. Um 110 n. Chr. war dieser Unterschied kaum noch wichtig. Mehr zählte,
-          wie reich jemand war. Die Cornēlier sind eine reiche, vornehme Familie, deren Vorfahren Patrizier waren.
+          wie reich jemand war. Die Cornēlier sind eine reiche, vornehme Familie, die zu den alten Patriziern gehört.
           Mārcus ist Senator.
       - type: note
         title: Merke
         blocks:
           - type: text
             text: |
-              Nicht alle einfachen Bürger waren arm, und nicht alle Reichen stammten aus altem Adel.
+              Nicht alle Plebejer waren arm, und nicht alle Reichen stammten aus altem Adel.
               **patrōnus** und **cliēns** halfen einander: Schutz gegen Treue.
 
   - type: section
@@ -87,7 +87,7 @@ blocks:
         header: [Rom um 110 n. Chr., Heute]
         rows:
           - [Der patrōnus hilft vor Gericht, Ein Anwalt hilft gegen Geld]
-          - [Der patrōnus hilft in der Not, Der Staat hilft mit Sozialhilfe]
+          - ["Der patrōnus hilft in der Not, der Kaiser verteilt Getreide", Der Staat hilft mit Sozialhilfe]
           - [Der cliēns begrüßt ihn jeden Morgen, Niemand muss so einen Besuch machen]
 
   - type: section
@@ -103,7 +103,7 @@ blocks:
           - { target: salūtātiō, source: Morgenbegrüßung, gender: f }
           - { target: tablīnum, source: Arbeitszimmer des Hausherrn, gender: n }
           - { target: patriciī, source: Patrizier (alter Adel), gender: m, note: Mehrzahl }
-          - { target: plēbs, source: das einfache Volk, gender: f }
+          - { target: plēbs, source: "die Plebejer (alle Bürger, die keine Patrizier waren)", gender: f }
 
   - type: section
     id: uebung
@@ -117,8 +117,8 @@ blocks:
           - { left: cliēns, right: Schützling }
           - { left: salūtātiō, right: Morgenbegrüßung }
           - { left: tablīnum, right: Arbeitszimmer }
-          - { left: plēbs, right: das einfache Volk }
-        explanation: "patrōnus = Schutzherr, cliēns = Schützling, salūtātiō = Morgenbegrüßung, tablīnum = Arbeitszimmer, plēbs = das einfache Volk."
+          - { left: plēbs, right: die Plebejer }
+        explanation: "patrōnus = Schutzherr, cliēns = Schützling, salūtātiō = Morgenbegrüßung, tablīnum = Arbeitszimmer, plēbs = die Plebejer."
       - type: multiple-choice
         id: patron-geben
         text: Was bekam ein cliēns von seinem patrōnus? Wähle alle passenden.
@@ -164,10 +164,10 @@ blocks:
         explanation: "salūtātiō = Morgenbegrüßung, patrōnus = Schutzherr, tablīnum = Arbeitszimmer."
       - type: true-false
         id: patron-arm
-        text: Alle Bürger aus dem einfachen Volk waren arm.
+        text: Alle Plebejer waren arm.
         answer: false
         hint: Lies im Kasten „Merke“ nach.
-        explanation: Nicht alle einfachen Bürger waren arm. Manche wurden zum Beispiel durch Handel reich.
+        explanation: Nicht alle Plebejer waren arm. Manche Familien wurden zum Beispiel durch Handel reich.
       - type: single-choice
         id: patron-staende
         text: Was stimmt über die Stände um 110 n. Chr.?

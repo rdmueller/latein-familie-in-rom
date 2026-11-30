@@ -73,6 +73,11 @@ Seiten-Szenen: 1 Lūcius und Mārcus gehen morgens aufs Forum; 2 Valeria und Lū
 mit der richtigen Zahl; 3 Thermen am Nachmittag, danach Circus/Amphitheater; 4 Cornēlia erklärt Valeria, wer im
 Haus wohnt; 5 Sextus kommt morgens zur salūtātiō ins ātrium und begleitet Mārcus danach aufs Forum.
 
+Fachliche Festlegungen (Prüfung): Die Ehefrau gehört zur familia (Hausgemeinschaft), steht um 110 n. Chr. aber
+nicht unter der Gewalt des Mannes (Ehe *sine manu*); im Schaubild gestrichelt. „Sklaverei ist heute überall
+verboten“, nicht „es gibt keine Sklaven mehr“. Die Römer schrieben 4 meist IIII; die Abziehregel ist die heutige.
+Reihenfolge im Bad: palaestra, tepidārium, caldārium, frīgidārium.
+
 Inhaltliche Grenzen (Creator): Stände um 110 n. Chr. ohne politische Bedeutung → kein Jahr der Ständekämpfe, keine
 Politik; Fehlvorstellung als „nicht alle einfachen Bürger waren arm, nicht alle Reichen alter Adel“. Kein
 Ehe-Mindestalter in Stufe 5-6. Gladiatoren: „Nicht jeder Kampf endete tödlich, viele überlebten mehrere Kämpfe“ –
@@ -129,7 +134,7 @@ keine Zahlen. Rollen von Alter und Geschlecht historisch einordnen, nicht werten
 | cliēns | Schützling, Klient |
 | salūtātiō | Morgenbegrüßung |
 | patriciī | Patrizier (alter Adel) |
-| plēbs | das einfache Volk |
+| plēbs | die Plebejer (alle Bürger, die keine Patrizier waren) |
 | tunica | Tunika |
 | toga | Toga |
 | stola | Stola (Kleid der Ehefrau) |

@@ -60,7 +60,7 @@ blocks:
 
           **Regel 2: Abziehen.** Steht ein kleineres Zeichen *vor* einem größeren, ziehst du es ab:
           IV = 5 − 1 = 4 und IX = 10 − 1 = 9. Ebenso XL = 40, XC = 90, CD = 400 und CM = 900.
-          Abziehen darf man nur I (vor V und X), X (vor L und C) und C (vor D und M).
+          Heute gilt: Abziehen darf man nur I (vor V und X), X (vor L und C) und C (vor D und M).
 
           Längere Zahlen liest du in Stücken von links nach rechts: MMXXVI = MM + XX + VI = 2000 + 20 + 6 = 2026.
       - type: note
@@ -71,7 +71,7 @@ blocks:
               **Es gibt keine Null.** Die Römer hatten kein Zeichen dafür. Die größte Zahl, die man heute mit
               den sieben Zeichen schreibt, ist MMMCMXCIX = 3999.
 
-              **Zwei Schreibweisen:** Die Römer schrieben 4 oft auch als IIII. Über einem Eingang steht noch heute
+              **Zwei Schreibweisen:** Die Römer schrieben 4 meist als IIII, manchmal als IV. Über einem Eingang steht noch heute
               LIIII für 54. Heute ist die Form mit Abziehen üblich: LIV.
 
   - type: section
@@ -82,9 +82,9 @@ blocks:
         caption: Zahlen schreiben in Rom und heute
         header: [Rom um 110 n. Chr., Heute]
         rows:
-          - [Sieben Zeichen (Buchstaben), "Zehn Ziffern: 0 bis 9"]
+          - [Sieben Zeichen (heute als Buchstaben geschrieben), "Zehn Ziffern: 0 bis 9"]
           - [Keine Null, Die Null zeigt eine leere Stelle]
-          - [54 als LIIII oder LIV, "54, römisch nur noch LIV"]
+          - [54 als LIIII oder LIV, "54, römisch meist LIV"]
           - [Nummern über Eingängen, Nummern an Stadiontoren]
 
   - type: section
@@ -92,7 +92,7 @@ blocks:
     title: Wörter für die Übungen
     blocks:
       - type: text
-        text: Einige Zeichen sind die Anfangsbuchstaben lateinischer Zahlwörter. Du kennst sie aus deutschen Wörtern wie Zentimeter und Millimeter.
+        text: "Die Zeichen C und M erinnern an die lateinischen Zahlwörter centum und mīlle. Du kennst sie aus Zentimeter und Millimeter."
       - type: vocabulary
         caption: Lateinische Zahlwörter
         languages: { source: de, target: la }

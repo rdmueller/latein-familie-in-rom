@@ -15,7 +15,7 @@ blocks:
         licence: CC-BY-4.0
       - type: text
         text: |
-          Nach dem Mittag ist die Arbeit für die meisten Römer vorbei. Die ganze Familie Cornēlius geht in die
+          Nach dem Mittag ist die Arbeit für viele Römer vorbei. Die ganze Familie Cornēlius geht in die
           Thermen, das große Bad. Valeria kommt mit. Sie wohnt mit ihren Eltern in einer *īnsula*, einem Mietshaus
           mit vielen kleinen Wohnungen. Ein eigenes Bad hat die Familie dort nicht.
 
@@ -32,7 +32,7 @@ blocks:
             info: Die Thermen waren für fast alle da. Reiche und einfache Leute badeten dort.
           - text: Nur Soldaten
             correct: false
-            info: Soldaten hatten in ihren Lagern eigene Bäder. In der Stadt badeten alle Bürger.
+            info: Soldaten hatten in ihren Lagern eigene Bäder. In der Stadt badeten fast alle Menschen.
         explanation: Der Eintritt in die Thermen war billig. So konnten fast alle Römer täglich baden.
 
   - type: section
@@ -45,8 +45,9 @@ blocks:
           Stunden (*hōrae*). Im Sommer war eine Stunde darum länger als im Winter. Gearbeitet wurde am Vormittag.
           Am Nachmittag gingen viele in die Thermen. Danach gab es die *cēna*, die Hauptmahlzeit.
 
-          **Die Thermen:** Man ging von Raum zu Raum: ins *caldārium* mit heißem Wasser, ins *tepidārium*, das
-          nur warm war, und ins *frīgidārium* mit kaltem Wasser. Auf der *palaestra* trieb man Sport. Man traf
+          **Die Thermen:** Auf der *palaestra* trieb man zuerst Sport. Dann ging man von Raum zu Raum: ins
+          *tepidārium*, das nur warm war, ins *caldārium* mit heißem Wasser und zum Schluss ins *frīgidārium* mit
+          kaltem Wasser. Man traf
           Freunde und redete. Die Thermen des Trajan waren 109 n. Chr. ganz neu.
       - type: labelled-figure
         image: images/stadtplan-2.svg
@@ -63,7 +64,7 @@ blocks:
           - { x: 85, y: 18, text: Thermen des Trajan }
       - type: text
         text: |
-          **Im Circus Maximus** fuhren Wagenlenker (*aurīgae*) mit vier Pferden um die Mauer in der Mitte. Es gab
+          **Im Circus Maximus** fuhren Wagenlenker (*aurīgae*) meist mit vier Pferden um die Mauer in der Mitte. Es gab
           vier Mannschaften mit Farben: die Grünen, die Blauen, die Roten und die Weißen. Die Zuschauer jubelten
           ihrer Farbe zu, so wie heute Fans ihrem Verein.
 
