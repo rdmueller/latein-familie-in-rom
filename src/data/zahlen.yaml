@@ -1,0 +1,14 @@
+# Römische Zahlen für die Übung zahlen-lesen. Jede Zahl enthält eine Subtraktion, darum unterscheidet sich
+# nurAddiert (alle Zeichen addiert) immer vom Wert. Keine Zahl der Erklärung (L bis LIIII, LIII, IV, IX, XL, XC, CD, CM, MMXXVI).
+- { roemisch: XIV, wert: 14, nurAddiert: 16, rechnung: "X + IV = 10 + 4 = 14" }
+- { roemisch: XIX, wert: 19, nurAddiert: 21, rechnung: "X + IX = 10 + 9 = 19" }
+- { roemisch: XXXIV, wert: 34, nurAddiert: 36, rechnung: "XXX + IV = 30 + 4 = 34" }
+- { roemisch: XLVII, wert: 47, nurAddiert: 67, rechnung: "XL + VII = 40 + 7 = 47" }
+- { roemisch: LXXIX, wert: 79, nurAddiert: 81, rechnung: "LXX + IX = 70 + 9 = 79" }
+- { roemisch: XCII, wert: 92, nurAddiert: 112, rechnung: "XC + II = 90 + 2 = 92" }
+- { roemisch: CXL, wert: 140, nurAddiert: 160, rechnung: "C + XL = 100 + 40 = 140" }
+- { roemisch: CCCXLIV, wert: 344, nurAddiert: 366, rechnung: "CCC + XL + IV = 300 + 40 + 4 = 344" }
+- { roemisch: CDXX, wert: 420, nurAddiert: 620, rechnung: "CD + XX = 400 + 20 = 420" }
+- { roemisch: MCMXC, wert: 1990, nurAddiert: 2210, rechnung: "M + CM + XC = 1000 + 900 + 90 = 1990" }
+- { roemisch: MMXIV, wert: 2014, nurAddiert: 2016, rechnung: "MM + X + IV = 2000 + 10 + 4 = 2014" }
+- { roemisch: DCCXCIX, wert: 799, nurAddiert: 821, rechnung: "DCC + XC + IX = 700 + 90 + 9 = 799" }

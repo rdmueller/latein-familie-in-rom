@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Ein Tag in der Stadt Rom
 summary: Mit Lūcius und Cornēlia durch Rom – vom Forum über die Zahlen am Amphitheater bis in die Thermen.
-pages: [stadt]
+pages: [stadt, zahlen]

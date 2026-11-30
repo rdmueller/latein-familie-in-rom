@@ -1,0 +1,196 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Römische Zahlen
+description: "Römische Zahlen lesen und schreiben: die sieben Zeichen, Addieren und Abziehen, und was die Römer nicht kannten."
+competencies: [roemische-zahlen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Zahlen über den Eingängen
+    blocks:
+      - type: figure
+        image: images/szene-zahlen.svg
+        alt: Fünf Eingänge des Amphitheaters. Über ihnen stehen die Zeichen L, LI, LII, LIII und LIIII. Davor stehen Lūcius und Valeria, Valeria hält eine kleine Marke aus Ton.
+        caption: Lūcius und Valeria vor den Eingängen des Amphitheaters. Über jedem Eingang steht eine Zahl.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Auf dem Rückweg vom Forum treffen Lūcius und sein Vater *Valeria* (10), Cornēlias Freundin. Ihr Vater hat
+          Eintrittsmarken aus Ton für die Spiele bekommen. Auf Valerias Marke steht LII. „Durch welchen Eingang
+          müssen wir?“, fragt sie. Über jedem Eingang steht eine Zahl – aber mit Buchstaben geschrieben.
+
+          **Auf dieser Seite lernst du**, römische Zahlen zu lesen und zu schreiben.
+      - type: multiple-choice
+        id: zahlen-einstieg
+        text: Wo kannst du heute römische Zahlen sehen? Wähle alle passenden Antworten.
+        options:
+          - text: Auf manchen Uhren
+            correct: true
+            info: Viele Kirchturm- und Wanduhren zeigen die Stunden mit römischen Zahlen.
+          - text: Auf dem Kassenzettel im Supermarkt
+            correct: false
+            info: Preise stehen dort mit unseren Ziffern 0 bis 9. Mit römischen Zahlen kann man schlecht rechnen.
+          - text: Als Jahreszahl an alten Gebäuden
+            correct: true
+            info: An Kirchen, Rathäusern und Denkmälern steht das Baujahr oft in römischen Zahlen.
+          - text: Bei Kapiteln in manchen Büchern
+            correct: true
+            info: Manche Bücher nummerieren ihre Kapitel mit I, II, III …
+        explanation: Römische Zahlen siehst du heute noch an Uhren, Gebäuden und in Büchern.
+
+  - type: section
+    id: erklaerung
+    title: Sieben Zeichen und zwei Regeln
+    blocks:
+      - type: table
+        caption: Die sieben Zeichen der römischen Zahlen
+        header: [Zeichen, Wert]
+        rows:
+          - [I, "1"]
+          - [V, "5"]
+          - [X, "10"]
+          - [L, "50"]
+          - [C, "100"]
+          - [D, "500"]
+          - [M, "1000"]
+      - type: text
+        text: |
+          **Regel 1: Addieren.** Stehen die Zeichen vom größten zum kleinsten, zählst du sie zusammen.
+          LIII = 50 + 1 + 1 + 1 = 53. Valerias Eingang LII ist also Nummer 52.
+
+          **Regel 2: Abziehen.** Steht ein kleineres Zeichen *vor* einem größeren, ziehst du es ab:
+          IV = 5 − 1 = 4 und IX = 10 − 1 = 9. Ebenso XL = 40, XC = 90, CD = 400 und CM = 900.
+          Abziehen darf man nur I (vor V und X), X (vor L und C) und C (vor D und M).
+
+          Längere Zahlen liest du in Stücken von links nach rechts: MMXXVI = MM + XX + VI = 2000 + 20 + 6 = 2026.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              **Es gibt keine Null.** Die Römer hatten kein Zeichen dafür. Die größte Zahl, die man heute mit
+              den sieben Zeichen schreibt, ist MMMCMXCIX = 3999.
+
+              **Zwei Schreibweisen:** Die Römer schrieben 4 oft auch als IIII. Über einem Eingang steht noch heute
+              LIIII für 54. Heute ist die Form mit Abziehen üblich: LIV.
+
+  - type: section
+    id: damals-heute
+    title: Damals und heute
+    blocks:
+      - type: table
+        caption: Zahlen schreiben in Rom und heute
+        header: [Rom um 110 n. Chr., Heute]
+        rows:
+          - [Sieben Zeichen (Buchstaben), "Zehn Ziffern: 0 bis 9"]
+          - [Keine Null, Die Null zeigt eine leere Stelle]
+          - [54 als LIIII oder LIV, "54, römisch nur noch LIV"]
+          - [Nummern über Eingängen, Nummern an Stadiontoren]
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Einige Zeichen sind die Anfangsbuchstaben lateinischer Zahlwörter. Du kennst sie aus deutschen Wörtern wie Zentimeter und Millimeter.
+      - type: vocabulary
+        caption: Lateinische Zahlwörter
+        languages: { source: de, target: la }
+        entries:
+          - { target: ūnus, source: eins }
+          - { target: quīnque, source: fünf }
+          - { target: decem, source: zehn }
+          - { target: centum, source: hundert, note: "Zeichen C" }
+          - { target: mīlle, source: tausend, note: "Zeichen M" }
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: zahlen-zeichen
+        text: Welcher Wert gehört zu welchem Zeichen?
+        pairs:
+          - { left: V, right: "5" }
+          - { left: L, right: "50" }
+          - { left: C, right: "100" }
+          - { left: D, right: "500" }
+          - { left: M, right: "1000" }
+        explanation: "V = 5, L = 50, C = 100 (centum), D = 500, M = 1000 (mīlle)."
+      - type: generated
+        id: zahlen-lesen
+        given:
+          z: { pick: 1, from: { data: zahlen } }
+        task:
+          text: "Welche Zahl ist {{z.roemisch}}?"
+        answer: { value: "z.wert", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "z.nurAddiert"
+            message: "Du hast alle Zeichen addiert. Steht ein kleineres Zeichen vor einem größeren, ziehst du es ab."
+        hint: Zerlege die Zahl in Stücke. Suche zuerst ein kleineres Zeichen vor einem größeren.
+        steps:
+          - "{{z.rechnung}}"
+      - type: true-false
+        id: zahlen-null
+        text: Die Römer hatten ein Zeichen für die Zahl Null.
+        answer: false
+        hint: Lies im Kasten „Merke“ nach.
+        explanation: Die Römer kannten kein Zeichen für null. Unsere Null kam viel später aus Indien über die arabische Welt nach Europa.
+      - type: language-task
+        id: zahlen-schreiben
+        languages: { source: de, target: la }
+        task: Schreibe die Zahl mit römischen Zeichen, so wie man es heute schreibt (mit Abziehen).
+        form: { case: ok }
+        items:
+          - cue: "8"
+            target: VIII
+            mistakes:
+              - answer: IIX
+                message: Abziehen darf man nur ein Zeichen. 8 ist 5 + 3.
+          - cue: "49"
+            target: XLIX
+            mistakes:
+              - answer: IL
+                message: I darf nur vor V und X stehen. Schreibe 40 und 9 einzeln.
+              - answer: XXXXVIIII
+                message: So schrieben es die Römer manchmal auch. Heute ist die Form mit Abziehen üblich.
+          - cue: "99"
+            target: XCIX
+            mistakes:
+              - answer: IC
+                message: I darf nur vor V und X stehen. Schreibe 90 und 9 einzeln.
+          - cue: "1984"
+            target: MCMLXXXIV
+            mistakes:
+              - answer: MDCCCCLXXXIIII
+                message: So schrieben es die Römer manchmal auch. Heute ist die Form mit Abziehen üblich.
+        explanation: Zerlege die Zahl in Tausender, Hunderter, Zehner und Einer und schreibe jedes Stück einzeln.
+      - type: single-choice
+        id: zahlen-uhr
+        text: Auf einer Uhr steht für die 4 nicht IV, sondern IIII. Was stimmt?
+        options:
+          - text: "IIII ist falsch, es muss IV heißen."
+            correct: false
+            info: Heute ist IV üblich. Aber IIII ist nicht falsch, die Römer schrieben 4 oft so.
+          - text: IIII bedeutet 6.
+            correct: false
+            info: Vier gleiche Zeichen zählt man zusammen, also 1 + 1 + 1 + 1 = 4.
+          - text: IIII ist eine alte Schreibweise für 4.
+            correct: true
+            info: Die Römer schrieben 4 als IV oder als IIII. Viele Uhren nutzen bis heute IIII.
+        explanation: Beide Schreibweisen gab es schon in Rom. Heute ist die Form mit Abziehen Standard.
+      - type: number
+        id: zahlen-boegen
+        text: Lūcius steht vor dem Eingang XLVIII. Valerias Eingang ist LII. Um wie viele Eingänge muss er weitergehen?
+        answer: 4
+        tolerance: 0
+        mistakes:
+          - answer: 16
+            message: "XLVIII ist nicht 68: Das X vor dem L wird abgezogen."
+        hint: Rechne beide Zahlen aus und ziehe die kleinere von der größeren ab.
+        explanation: XLVIII = 40 + 8 = 48 und LII = 52. 52 − 48 = 4 Eingänge.
+      - type: text
+        text: |
+          **Geschafft:** Du kannst römische Zahlen lesen und schreiben, mit Addieren und Abziehen. Morgen gehen
+          Lūcius und Valeria durch Eingang LII. Vorher aber geht die ganze Familie am Nachmittag ins Bad –
+          auf der nächsten Seite.
