@@ -221,8 +221,10 @@ keine Zahlen. Rollen von Alter und Geschlecht historisch einordnen, nicht werten
    erzählen kurze Dialoge statt Szenen.
 4. Neue lateinische Wörter mit Makrons in Wiktionary prüfen und in die Tabelle oben eintragen (eine Bedeutung).
 5. Bilder wachsen weiter (`hausplan-3.svg`, `insula.svg`).
-6. Zwei Prüfer: Lernenden-Check und fachliche Prüfung (Latein- oder Geschichtslehrkraft).
-7. `npx --no -- lernapps check`, Commit (Conventional Commits), PR.
+6. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt
+   (Kapitel 1 und 2: je ein Schritt pro Seite mit drei Übungen; keine Übung, die auf die Seite verweist).
+7. Zwei Prüfer: Lernenden-Check und fachliche Prüfung (Latein- oder Geschichtslehrkraft).
+8. `npx --no -- lernapps check`, Commit (Conventional Commits), PR.
 
 ## Rules learned from mistakes
 
