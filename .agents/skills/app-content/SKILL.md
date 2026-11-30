@@ -69,9 +69,20 @@ erlebt, gab es so in Rom.“). Rom um 110 n. Chr., unter Kaiser Trajan.
   īnsula. Braune tunica, Schürze.
 - Valeria – seine Tochter, 10, Freundin von Cornēlia; Zopf, grüne tunica.
 
-Seiten-Szenen: 1 Lūcius und Mārcus gehen morgens aufs Forum; 2 Valeria und Lūcius suchen am Amphitheater den Bogen
-mit der richtigen Zahl; 3 Thermen am Nachmittag, danach Circus/Amphitheater; 4 Cornēlia erklärt Valeria, wer im
-Haus wohnt; 5 Sextus kommt morgens zur salūtātiō ins ātrium und begleitet Mārcus danach aufs Forum.
+Ablauf der Geschichte (wie gebaut, zwei Tage):
+
+- Tag 1, Seite `stadt`: Lūcius geht morgens mit Mārcus aufs Forum (Szene `szene-stadt.svg`); Cornēlia freut sich
+  aufs Bad am Nachmittag. Auf dem Rückweg kommen sie am Amphitheater vorbei.
+- Tag 1, Seite `zahlen`: Am Amphitheater treffen sie Valeria; ihr Vater hat Eintrittsmarken aus Ton (LII) für die
+  Spiele in ein paar Tagen (`szene-zahlen.svg`, Eingänge L–LIIII). Die Spiele selbst kommen nicht vor.
+- Tag 1, Seite `alltag`: Nachmittags Thermen des Trajan, Valeria kommt mit (`szene-alltag.svg`). Cornēlia erzählt vom
+  letzten Wagenrennen (Grüne). Ende: Am nächsten Morgen warten Männer vor der Tür.
+- Tag 2, Seite `familia`: Valeria kommt mit ihrem Vater, er wartet vor der Tür; Cornēlia zeigt ihr das Haus, sie
+  treffen Caecilia und Syrus. Ende: Syrus öffnet, die Männer kommen ins ātrium.
+- Tag 2, Seite `patron`: salūtātiō im ātrium (`szene-patron.svg`), Sextus erzählt seine Sorgen, begleitet Mārcus
+  aufs Forum. Ende: Ausblick auf ein späteres Kapitel (Schule, Syrus).
+- Kapitel 3 kann an Tag 3 anschließen: Lūcius geht zur Schule; Syrus' Leben; die Spiele mit Eingang LII können dort
+  oder später stattfinden.
 
 Fachliche Festlegungen (Prüfung): Die Ehefrau gehört zur familia (Hausgemeinschaft), steht um 110 n. Chr. aber
 nicht unter der Gewalt des Mannes (Ehe *sine manu*); im Schaubild gestrichelt. „Sklaverei ist heute überall
@@ -79,7 +90,7 @@ verboten“, nicht „es gibt keine Sklaven mehr“. Die Römer schrieben 4 meis
 Reihenfolge im Bad: palaestra, tepidārium, caldārium, frīgidārium.
 
 Inhaltliche Grenzen (Creator): Stände um 110 n. Chr. ohne politische Bedeutung → kein Jahr der Ständekämpfe, keine
-Politik; Fehlvorstellung als „nicht alle einfachen Bürger waren arm, nicht alle Reichen alter Adel“. Kein
+Politik; Fehlvorstellung als „nicht alle Plebejer waren arm, nicht alle Reichen alter Adel“ (plēbs = Stand der Plebejer, fachliche Prüfung). Kein
 Ehe-Mindestalter in Stufe 5-6. Gladiatoren: „Nicht jeder Kampf endete tödlich, viele überlebten mehrere Kämpfe“ –
 keine Zahlen. Rollen von Alter und Geschlecht historisch einordnen, nicht werten.
 
@@ -143,8 +154,14 @@ keine Zahlen. Rollen von Alter und Geschlecht historisch einordnen, nicht werten
 
 - Orte zuordnen (`stadt-rom`): `matching` Ort → Aufgabe, rechte Seite ≤ 35 Zeichen. Beispiel
   `stadt-orte-zuordnen`.
-- Ort auf dem Plan (`stadt-rom`): `single-choice` mit Stadtplan in `material` (Nummern, keine Legende); gefragt ist
-  der Ort zu einer Nummer.
+- Ort auf dem Plan (`stadt-rom`): `single-choice` mit Stadtplan in `material` (Buchstaben, `legend: false`);
+  gefragt ist ein Ort über seine Aufgabe, nicht über seine Form (`stadt-plan-palatin`).
+- Übungen je Seite (wie gebaut): stadt 5 (matching, single-choice mit Plan, true-false, language-task write,
+  single-choice Transfer); zahlen 6 (matching, generated, true-false, language-task write mit cue, single-choice
+  Uhr, number); alltag 6 (matching, ordering, true-false, single-choice, language-task gap, single-choice); familia 5
+  (matching, multiple-choice andere Familie, language-task write, true-false, single-choice heute); patron 6
+  (matching, multiple-choice, ordering, language-task gap, true-false, single-choice Stände). Dazu je eine
+  Einstiegsaufgabe.
 - Lateinischen Namen schreiben: `language-task` `write`, `languages: { source: de, target: la }`,
   `form: { accents: ok, case: ok }`, Aufgabentext nennt die Makron-Regel. Beispiel `stadt-namen-schreiben`.
 - Zahlen lesen (`roemische-zahlen`): `generated` aus `src/data/zahlen.yaml` (Datensätze `roemisch`, `wert`,
@@ -168,14 +185,19 @@ keine Zahlen. Rollen von Alter und Geschlecht historisch einordnen, nicht werten
 - `viewBox` 640 breit; Schrift mindestens 24. Legende unten links (unten rechts liegt das Lizenz-Badge).
 - Farben: Wasser `#7fb3d5`, Hügel `#c8d6a0`, Bauten `#e8c39e` mit Rand `#7a5230`, Schrift `#222`. Personen in den
   Farben ihrer Kleidung (siehe Figuren). Nummern in weißen Kreisen mit schwarzem Rand.
-- Stadtplan: `stadtplan-1.svg` (Seite 1: 1 Capitōlium, 2 Forum Rōmānum, 3 Palātium, 4 Circus Maximus,
-  5 Amphitheātrum Flāvium, Tiber links), `stadtplan-2.svg` (Seite 3: + 6 Thermen des Trajan). Schematisch, nicht
-  maßstäblich – die Bildunterschrift sagt es. Für Übungen `stadtplan-nummern.svg` ohne Legende.
-- `boegen.svg` (Seite 2): Bögen mit Zahlen der Erklärung (XXIII, XXIV, XXIX, XL, LIIII).
-- `familia.svg` (Seite 4): Schaubild, pater familiās oben, darunter Caecilia, Cornēlia, Lūcius, Syrus.
-- Hausplan: `hausplan-1.svg` (Seite 4: Eingang, ātrium mit impluvium), `hausplan-2.svg` (Seite 5: + tablīnum,
-  Klienten vor der Tür). Kapitel 4: `hausplan-3.svg` (+ peristȳlium, culīna) und `insula.svg`.
-- Szenen `szene-<seite>.svg`: einfache Figuren (Kopf, Körper als Tunika-Form), Personen an festen Plätzen.
+- Stadtplan: `stadtplan-1.svg` (Seite 1, `labelled-figure` mit den Nummern 1 Kapitol, 2 Forum Romanum, 3 Palatin,
+  4 Circus Maximus, 5 Amphitheater; Tiber links), `stadtplan-2.svg` (Seite 3: + 6 Thermen des Trajan). Schematisch,
+  nicht maßstäblich. Die SVGs enthalten nur Formen (Schrift nur „Tiber“); Nummern und Namen setzt die
+  `labelled-figure`. Für die Übung dieselbe Datei mit Buchstaben A–E und `legend: false`. Der Text erklärt Farben
+  und Formen (grün Hügel, braun Bauten, Rechtecke Tempel/Paläste, Linie Straße, Mittelmauer im Circus, Arena).
+- `szene-zahlen.svg` (Seite 2): fünf Eingänge L, LI, LII, LIII, LIIII mit Lūcius und Valeria (Szene und Bild der
+  Erklärung zugleich). Übungen nutzen andere Zahlen (`src/data/zahlen.yaml`, XLVIII).
+- `familia.svg` (Seite 4): Schaubild, Mārcus (pater familiās) oben, daneben gestrichelt Caecilia (Frau, nicht unter
+  seiner Gewalt), darunter mit Linien Cornēlia, Lūcius, Syrus. Die Übung fragt eine andere Familie ab (Quīntus Aemilius).
+- Hausplan: `hausplan-1.svg` (Seite 4: 1 Eingang, 2 ātrium, 3 impluvium, 4 Schlafräume; hinterer Teil grau),
+  `hausplan-2.svg` (Seite 5: dieselben 1–4 + 5 tablīnum, Punkte = wartende Klienten). Nummern bleiben, neue kommen
+  hinten dazu. Kapitel 4: `hausplan-3.svg` (+ peristȳlium, culīna) und `insula.svg`.
+- Szenen `szene-<seite>.svg` (stadt, zahlen, alltag, patron; familia hat keine): einfache Figuren (Kopf mit Augen, Körper als Tunika-Form), Kleidung wie unter „Content structure“.
 - Kein Bild zeigt die Lösung einer Übung derselben Seite. `alt` sagt, was zu sehen ist; `caption`, worauf man achtet.
 
 ## Sources
