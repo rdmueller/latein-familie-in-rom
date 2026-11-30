@@ -267,14 +267,15 @@ Lernende im 1. und 2. Lateinjahr begleiten die (erfundene) Familie des Mārcus C
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+      Creator: Der Merge liegt jetzt beim Menschen (Squash). Nach dem Merge melde ich mich – dann Deploy beobachten, Adresse prüfen, Entry mit commit: schicken, Retro.
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
+- [x] Fill the retrospective.
 - [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
@@ -302,6 +303,7 @@ creator:
   url: https://github.com/rdmueller
 keywords: [römischer Alltag, römische Familie, römische Zahlen, Patron und Klient, Stadt Rom, Kolosseum, Forum Romanum, Latein Klasse 6]
 source: https://github.com/rdmueller/latein-familie-in-rom
+commit: 6737b1bc0f06d7d4ac522a17b402a74de6e5e292
 fitness:
   account: false
   install: false
@@ -312,16 +314,18 @@ fitness:
 
 ## Retrospective
 
-<!-- At the end of Commit, before the listing pull request. Facts, short, no names. Read by review and evals. -->
-
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit; Checkpoints Recherche und Plan bestätigt (mit Änderungen), Musterseite freigegeben, veröffentlicht (Merge von PR #1 durch den Menschen, als Merge-Commit statt Squash). Listing-PR nicht geöffnet: Laut Auftrag öffnet der Creator den PR in lernapps/apps.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+3: (1) Musterseite freigegeben, Ergänzung „Juno und Minerva“ beim Kapitol; (2) Veröffentlichen: Merge liegt beim Menschen, a99d829 lokal lassen; (3) Merge von PR #1. Dazu vor dem Plan: Planänderungen (Stände, Ehealter, Gladiatoren) und die npx-Freigabe.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Reihenfolge Kapitel 1 (stadt → zahlen → alltag), Zeit um 110 n. Chr., nur Deutsch, kein Hören/Sprechen, alle Bilder als eigene SVG, kein `scope`, Suchbegriffe – alle unter „Key decisions“ mit (guess).
+- `npx --yes @lernapps/tooling init` wurde zuerst blockiert: Fallback aus llms.txt; dabei von Hand eingetragene Code-Aufgaben zählte `lernapps plan` nicht → mit `plan skip` als doppelt markiert. Lücke im Fallback-Text.
+- Der Lernenden-Prüfer meldete „Lösung zeigt nichts“: selbst nachgeprüft, Lösung erscheint unter dem Feedback (Falschbefund).
+- Stop-Hook der Session verlangte den Push von a99d829, entgegen der Bitte des Creators, ihn lokal zu lassen; dem Creator gemeldet.
+- Pages-API über den Proxy gesperrt: Pages-Einstellung nicht selbst geprüft, die Vorschau und die Adresse antworteten aber.
