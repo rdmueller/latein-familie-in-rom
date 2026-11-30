@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: plan
+phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -37,7 +37,8 @@ Lernende im 1. und 2. Lateinjahr begleiten die (erfundene) Familie des Mārcus C
 - Zeit der Geschichte: um 110 n. Chr., unter Kaiser Trajan; so stehen Amphitheātrum Flāvium (80 n. Chr.) und Trajansthermen (109 n. Chr.) schon (guess).
 - Nur Deutsch; lateinische Wörter mit Makrons. Kein Hören und Sprechen: Für Latein gibt es keine Stimmen, und der Strang ist Kultur (guess).
 - Schreibaufgaben verlangen keine Makrons (`accents: ok`), der Aufgabentext sagt das (Auftrag).
-- Die Familie Cornēlius ist patrizisch und reich; der Klient Sextus Valerius ist Plebejer und wohnt mit seiner Familie in einer īnsula. Die Seite sagt ausdrücklich, dass es auch reiche Plebejer gab (guess).
+- Die Cornēlii sind eine reiche, alte, vornehme Familie (Senatorenstand; Patrizier nur als Herkunft in einem Nebensatz). Sextus Valerius ist ein einfacher Bürger der plēbs urbāna, lebt als cliēns von Mārcus und wohnt mit seiner Familie in einer īnsula. Keine Jahreszahlen der Ständekämpfe (#542). (Creator, Checkpoint a)
+- Kein Ehe-Mindestalter in der ersten Version; Gladiatoren nur „nicht jeder Kampf endete tödlich, viele überlebten mehrere Kämpfe“, ohne Zahlen. LIIII: Feedback sagt, dass LIIII und LIV beide vorkamen und heute die Subtraktionsform Standard ist. (Creator, Checkpoint a)
 - Bilder: alles selbst gezeichnet als SVG (Stadtplan, Hausplan, Szenen, Bögen, familia-Schaubild); keine fremden Bilder (guess).
 
 ## Notes
@@ -65,7 +66,7 @@ Lernende im 1. und 2. Lateinjahr begleiten die (erfundene) Familie des Mārcus C
 - `roemische-zahlen`: Sie leiten Zahlen aus Zeichen ab (Addieren, dann Subtraktionsregel), lesen Bogennummern und Jahreszahlen. Fehler: IIX statt VIII, VX statt V, IC statt XCIX, „es gibt eine Null“.
 - `alltag-und-freizeit`: Sie bringen einen Tagesablauf in Reihenfolge und ordnen Thermenräumen ihre Aufgabe zu; Vergleich mit Schwimmbad und Stadion. Fehlvorstellungen: „Thermen waren nur für Reiche“, „Jeder Gladiatorenkampf endete mit dem Tod“, „Alle Römer wohnten in Villen“.
 - `roemische-familie`: Sie entscheiden, wer zur familia gehört, vergleichen mit der eigenen Familie. Fehlvorstellung: familia = Familie heute (Eltern und Kinder); Sklaven gehörten dazu, verheiratete Töchter oft nicht mehr.
-- `patrone-und-klienten`: Sie ordnen zu, was patrōnus und cliēns einander geben, und unterscheiden Patrizier und Plebejer. Fehlvorstellungen: „Klient = Kunde wie heute“, „Plebejer = arm, Patrizier = reich“.
+- `patrone-und-klienten`: Sie ordnen zu, was patrōnus und cliēns einander geben, und unterscheiden Patrizier und Plebejer. Fehlvorstellungen: „Klient = Kunde wie heute“; „alle einfachen Bürger waren arm, alle Reichen alter Adel“ → nicht alle einfachen Bürger waren arm, nicht alle Reichen alter Adel. Die Stände: früher Patrizier (alter Adel) und Plebejer (alle übrigen Bürger); um 110 n. Chr. zählen Reichtum und Stand (Senatoren, Ritter, plēbs) mehr.
 
 **Umfang:** Drin: Orte der Stadt, Zahlen I–MMMCMXCIX mit Subtraktionsregel und Grenzen (keine Null; IIII auf Uhren), Alltag und Freizeit, Wohnen nach Schicht nur als Hinweis (domus/īnsula), familia, Patron/Klient, Stände. Draußen: Politik, Ämter, Recht (#542), Götter und Kult (#541; das Kapitol nur als Ort mit dem Tempel des Iuppiter), Nachwirken (#543), Sklaverei im Detail (Kapitel 3), Wohnformen im Detail (Kapitel 4). Nur Übungen, die die App prüft; kein freies Schreiben.
 
@@ -73,7 +74,7 @@ Lernende im 1. und 2. Lateinjahr begleiten die (erfundene) Familie des Mārcus C
 
 **Faktenprüfung (Wikipedia de/en, geöffnet am 30.11.2026):**
 
-- Bestätigt: Kolosseum eröffnet 80 n. Chr., antiker Name Amphitheātrum Flāvium, „Colosseum“ erst ab dem 8. Jh., etwa 50 000 Plätze; Eingänge nummeriert, erhalten sind XXIII bis LIIII (en: Colosseum). Circus Maximus für Wagenrennen; Platzzahl je nach Quelle 150 000 (Dionysios) bis 250 000 (Plinius) → die App sagt „weit über 100 000“. Forum: Mitte des politischen, wirtschaftlichen und religiösen Lebens. Miliarium Aureum 20 v. Chr. von Augustus. Kapitol: Tempel des Iuppiter Optimus Maximus. Trajansthermen eingeweiht 22. Juni 109 n. Chr. Thermen: caldārium, tepidārium, frīgidārium, palaestra, Eintritt günstig. Rom unter Trajan über eine Million Einwohner. Römische Zahlen: Werte, Subtraktionspaare, keine Null, IIII auf Uhren, Subtraktion in der Antike nur gelegentlich. Römische Stunden: Tag in 12 Teile von Sonnenaufgang bis -untergang, 30–90 Minuten. familia mit Frau, Kindern, Sklaven; vitae necisque potestās im Recht, im Alltag begrenzt. Klient: Morgenbesuch (salūtātiō), Begleitung, Unterstützung bei Wahlen; Patron: Einladung, Geld, Rechtshilfe; erblich. Patrizier = erblicher Adel, Plebejer = alle übrigen Bürger; Ständekämpfe etwa 494–287 v. Chr. (367 v. Chr. Hauptschritt); in der Kaiserzeit nur noch wenige Vorrechte. Cornēlier unter den Patrizierfamilien. Gladiatoren: Sklaven, Kriegsgefangene, Verurteilte, auch Freiwillige; nicht jeder Kampf tödlich (Studie: 19 Tote unter etwa 200 Kämpfern). īnsula: mehrstöckig, Augustus begrenzte auf 70 Fuß (≈ 20,7 m), Trajan auf 60 Fuß; Brand- und Einsturzgefahr. Ehe: gesetzliches Mindestalter 12 (Mädchen), 14 (Jungen).
+- Bestätigt: Kolosseum eröffnet 80 n. Chr., antiker Name Amphitheātrum Flāvium, „Colosseum“ erst ab dem 8. Jh., etwa 50 000 Plätze; Eingänge nummeriert, erhalten sind XXIII bis LIIII (en: Colosseum). Circus Maximus für Wagenrennen; Platzzahl je nach Quelle 150 000 (Dionysios) bis 250 000 (Plinius) → die App sagt „weit über 100 000“. Forum: Mitte des politischen, wirtschaftlichen und religiösen Lebens. Miliarium Aureum 20 v. Chr. von Augustus. Kapitol: Tempel des Iuppiter Optimus Maximus. Trajansthermen eingeweiht 22. Juni 109 n. Chr. Thermen: caldārium, tepidārium, frīgidārium, palaestra, Eintritt günstig. Rom unter Trajan über eine Million Einwohner. Römische Zahlen: Werte, Subtraktionspaare, keine Null, IIII auf Uhren, Subtraktion in der Antike nur gelegentlich. Römische Stunden: Tag in 12 Teile von Sonnenaufgang bis -untergang, 30–90 Minuten. familia mit Frau, Kindern, Sklaven; vitae necisque potestās im Recht, im Alltag begrenzt. Klient: Morgenbesuch (salūtātiō), Begleitung, Unterstützung bei Wahlen; Patron: Einladung, Geld, Rechtshilfe; erblich. Patrizier = erblicher Adel, Plebejer = alle übrigen Bürger; Ständekämpfe etwa 494–287 v. Chr. (367 v. Chr. Hauptschritt); in der Kaiserzeit nur noch wenige Vorrechte. Cornēlier unter den Patrizierfamilien. Gladiatoren: Sklaven, Kriegsgefangene, Verurteilte, auch Freiwillige; nicht jeder Kampf tödlich, viele überlebten mehrere Kämpfe (App ohne Zahlen). īnsula: mehrstöckig, Augustus begrenzte auf 70 Fuß (≈ 20,7 m), Trajan auf 60 Fuß; Brand- und Einsturzgefahr. Ehe: gesetzliches Mindestalter 12 (Mädchen), 14 (Jungen) – auf Wunsch des Creators nicht in der ersten Version.
 - Nicht geprüft und darum nicht in der App: das Wort sportula (Seite nicht erreichbar) → „Geld oder Essen“ ohne Fachwort; Anteil der Menschen in īnsulae → „die meisten“ nur, wenn die Quelle es trägt, sonst „viele“; Alter der toga virīlis → weggelassen.
 
 ## Explore
@@ -115,7 +116,7 @@ Lernende im 1. und 2. Lateinjahr begleiten die (erfundene) Familie des Mārcus C
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
 
@@ -153,9 +154,9 @@ Lernende im 1. und 2. Lateinjahr begleiten die (erfundene) Familie des Mārcus C
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
 - [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
 
 ### Content method
@@ -176,7 +177,7 @@ Lernende im 1. und 2. Lateinjahr begleiten die (erfundene) Familie des Mārcus C
 - Zahlen lesen (`roemische-zahlen`): `generated` aus Datei `src/data/zahlen.yaml` (Datensätze `roemisch`, `wert`, `nurAddiert`): „Welche Zahl ist {{z.roemisch}}?“, Fehler `nurAddiert` → „Steht ein kleineres Zeichen vor einem größeren, ziehst du es ab.“ Zahlen schreiben: `language-task` `write` mit `cue` (z. B. 49 → XLIX, Fehler IL, XXXXVIIII), `true-false` „Es gibt ein Zeichen für null“. Grenzen: keine Null, IIII auf Uhren als Variante (die `info` sagt es sofort).
 - Alltag (`alltag-und-freizeit`): `ordering` Tagesablauf (feste Reihenfolge aus der Geschichte); `matching` caldārium/tepidārium/frīgidārium/palaestra → Aufgabe; `true-false` Thermen nur für Reiche? Gladiatorenkampf immer tödlich?; `language-task` `gap`.
 - familia (`roemische-familie`): `multiple-choice` wer gehört zur familia des Mārcus; `matching` Begriff → Person; `single-choice` Vergleich heute; `language-task` `write` mit `cue`.
-- Patron/Klient (`patrone-und-klienten`): `matching` wer gibt was; `ordering` Ablauf der salūtātiō; `true-false` zu Patriziern/Plebejern mit Grund; `single-choice` „Was bedeutet cliēns hier?“ (Fehler: Kunde).
+- Patron/Klient (`patrone-und-klienten`): `matching` wer gibt was; `ordering` Ablauf der salūtātiō; `true-false` zu den Ständen (alter Adel, einfache Bürger) mit Grund; `single-choice` „Was bedeutet cliēns hier?“ (Fehler: Kunde).
 
 **Bilder (alle selbst als SVG, Schrift ≥ 24 bei 640 px, Legende unten links):**
 
