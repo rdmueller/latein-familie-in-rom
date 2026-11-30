@@ -29,14 +29,14 @@ blocks:
         options:
           - text: Fußballstadion
             correct: false
-            info: Im Stadion schaut man Spiele an. Man kauft dort nicht ein und klärt keinen Streit vor Gericht.
+            info: Im Stadion schaut man Spiele an. Läden und Gericht gibt es dort nicht.
           - text: Marktplatz mit Rathaus
             correct: true
-            info: Am Marktplatz kauft man ein, trifft Leute, und im Rathaus wird über die Stadt entschieden. So ein Treffpunkt für vieles war auch das Forum.
+            info: Am Marktplatz kauft man ein und trifft Leute, im Rathaus wird entschieden. So ähnlich war das Forum.
           - text: Hallenbad
             correct: false
-            info: Ins Bad geht man zum Schwimmen und Erholen. Einkaufen und Gericht gehören nicht dazu.
-        explanation: Das Forum war die Mitte der Stadt. Ein Marktplatz mit Rathaus hat heute ähnliche Aufgaben.
+            info: Ins Bad geht man zum Schwimmen. Läden und Gericht gibt es dort nicht.
+        explanation: Das Forum war die Mitte der Stadt, wie heute ein Marktplatz mit Rathaus.
 
   - type: section
     id: erklaerung
@@ -120,7 +120,7 @@ blocks:
           - { left: Amphitheater, right: Kämpfe von Gladiatoren }
           - { left: Kapitol, right: Tempel des Jupiter }
           - { left: Palatin, right: Palast des Kaisers }
-        explanation: "Auf dem Forum gab es Läden, Gerichte und Reden. Im Circus fuhren Wagen, im Amphitheater kämpften Gladiatoren. Auf dem Kapitol stand der Tempel des Jupiter, auf dem Palatin wohnte der Kaiser."
+        explanation: Circus = Wagen, Amphitheater = Gladiatoren, Kapitol = Jupiter, Palatin = Kaiser, Forum = Läden und Gerichte.
       - type: single-choice
         id: stadt-plan-palatin
         text: "Lūcius möchte den Hügel sehen, auf dem der Kaiser wohnt. Zu welchem Buchstaben auf dem Plan muss er gehen?"
@@ -141,23 +141,23 @@ blocks:
         options:
           - text: A
             correct: false
-            info: A ist auch ein Hügel, das Kapitol. Dort stand der Tempel des Jupiter, nicht der Palast.
+            info: A ist das Kapitol mit dem Tempel des Jupiter.
           - text: E
             correct: false
-            info: E ist das ovale Amphitheater, kein Hügel. Dort kämpften Gladiatoren.
+            info: E ist das Amphitheater, kein Hügel.
           - text: C
             correct: true
-            info: C ist der Palatin. Dort wohnte der Kaiser in seinem Palast.
+            info: C ist der Palatin mit dem Palast des Kaisers.
           - text: D
             correct: false
-            info: D ist die lange Bahn des Circus Maximus. Dort fuhren Wagenrennen.
-        explanation: Auf dem Plan gibt es zwei Hügel, A und C. Der Kaiser wohnte auf dem Palatin, gleich unter dem Forum.
+            info: D ist der Circus Maximus, kein Hügel.
+        explanation: Der Kaiser wohnte auf dem Palatin, dem Hügel unter dem Forum.
       - type: true-false
         id: stadt-name-kolosseum
         text: Die Römer nannten ihr Amphitheater schon „Kolosseum“.
         answer: false
         hint: Lies im Kasten „Merke“ nach, wann das Amphitheater seinen heutigen Namen bekam.
-        explanation: Die Römer sagten Amphitheātrum Flāvium. Der Name „Kolosseum“ kam erst im Mittelalter auf.
+        explanation: Die Römer sagten Amphitheātrum Flāvium. „Kolosseum“ heißt es erst seit dem Mittelalter.
       - type: language-task
         id: stadt-namen-schreiben
         languages: { source: de, target: la }
@@ -181,24 +181,24 @@ blocks:
             mistakes:
               - answer: Tiber
                 message: Das ist der deutsche Name. Der lateinische hat noch zwei Buchstaben am Ende.
-        explanation: Viele deutsche Namen kommen von den lateinischen. Kapitol kommt von Capitōlium, Palatin von Palātium.
+        explanation: Viele deutsche Namen kommen von den lateinischen.
       - type: single-choice
         id: stadt-einkauf
         text: "Eine Frau will in einem Laden Stoff kaufen und danach einen Streit mit ihrem Nachbarn vor Gericht klären. Wohin geht sie?"
         options:
           - text: In den Circus Maximus
             correct: false
-            info: Der Circus war eine Rennbahn. Dort gab es weder Läden für Stoff noch Gerichte.
+            info: Der Circus war eine Rennbahn, ohne Läden und Gericht.
           - text: Auf den Palatin
             correct: false
-            info: Auf dem Palatin wohnte der Kaiser. Läden und Gerichte waren unten auf dem Forum.
+            info: Auf dem Palatin wohnte der Kaiser.
           - text: Ins Amphitheater
             correct: false
-            info: Im Amphitheater sah man Kämpfe. Recht gesprochen wurde dort nicht.
+            info: Im Amphitheater sah man Kämpfe, kein Gericht.
           - text: Aufs Forum Romanum
             correct: true
-            info: Auf dem Forum gab es Läden und Gerichte nah beieinander. Dort kann sie beides erledigen.
-        explanation: Am Forum lagen Läden, Gerichte und Tempel dicht beieinander. Darum war dort immer viel los.
+            info: Auf dem Forum lagen Läden und Gerichte nah beieinander.
+        explanation: Am Forum konnte man vieles an einem Ort erledigen.
       - type: text
         text: |
           **Geschafft:** Du kennst jetzt fünf wichtige Orte Roms. Auf dem Weg zum Amphitheater entdeckt Lūcius
