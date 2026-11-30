@@ -40,6 +40,8 @@ Lernende im 1. und 2. Lateinjahr begleiten die (erfundene) Familie des Mārcus C
 - Die Cornēlii sind eine reiche, alte, vornehme Familie (Senatorenstand; Patrizier nur als Herkunft in einem Nebensatz). Sextus Valerius ist ein einfacher Bürger der plēbs urbāna, lebt als cliēns von Mārcus und wohnt mit seiner Familie in einer īnsula. Keine Jahreszahlen der Ständekämpfe (#542). (Creator, Checkpoint a)
 - Kein Ehe-Mindestalter in der ersten Version; Gladiatoren nur „nicht jeder Kampf endete tödlich, viele überlebten mehrere Kämpfe“, ohne Zahlen. LIIII: Feedback sagt, dass LIIII und LIV beide vorkamen und heute die Subtraktionsform Standard ist. (Creator, Checkpoint a)
 - Bilder: alles selbst gezeichnet als SVG (Stadtplan, Hausplan, Szenen, Bögen, familia-Schaubild); keine fremden Bilder (guess).
+- Kein `scope`: Die App hat keine `open-task` und folgt keinem Material des Creators (structure.md). Dafür `tutor.rules` in `app.yaml`: Figuren erfunden, Makrons, keine Politik und keine Jahreszahlen der Ständekämpfe (guess).
+- Fünf Code-Aufgaben hatte ich zuerst von Hand eingetragen; das Tool zählt sie nicht. Sie sind mit `plan skip` als doppelt markiert und durch Aufgaben aus `plan add` ersetzt.
 
 ## Notes
 
@@ -213,15 +215,16 @@ Lernende im 1. und 2. Lateinjahr begleiten die (erfundene) Familie des Mārcus C
       `npx --no -- lernapps create --archetype <archetype>`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-<archetype>`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-<archetype>`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
-- [ ] Musterseite `tag-in-rom/stadt`: Einstieg, Stadtplan 1, Vergleich, Wörter, 5 Übungen; Startseite mit Hinweis „Figuren erfunden“. Zeigt das Muster aller Seiten.
+- [x] Musterseite tag-in-rom/stadt bauen: Einstieg mit Szene, Stadtplan 1, damals-heute, Wörter, 5 Übungen; Startseite und app.yaml mit Hinweis, dass die Figuren erfunden sind. Zeigt das Muster aller Seiten.
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
+- [x] (skipped: doppelt: von Hand eingetragen, ersetzt durch die Aufgabe davor) Musterseite `tag-in-rom/stadt`: Einstieg, Stadtplan 1, Vergleich, Wörter, 5 Übungen; Startseite mit Hinweis „Figuren erfunden“. Zeigt das Muster aller Seiten.
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.

@@ -1,0 +1,198 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wichtige Orte in Rom
+description: "Forum, Kapitol, Palatin, Circus Maximus und Amphitheater: wo sie lagen und wozu die Römer sie brauchten."
+competencies: [stadt-rom]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Morgen in Rom
+    blocks:
+      - type: figure
+        image: images/szene-stadt.svg
+        alt: Ein Mann in weißer Toga und ein Junge in roter Tunika gehen Hand in Hand auf einen Tempel mit Säulen zu.
+        caption: Mārcus Cornēlius und sein Sohn Lūcius auf dem Weg zum Forum.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Rom, um 110 n. Chr. Über eine Million Menschen leben in der Stadt. Der neunjährige *Lūcius* darf heute
+          mit seinem Vater *Mārcus Cornēlius* in die Stadt. Seine Schwester *Cornēlia* (11) will am Nachmittag
+          unbedingt ein Wagenrennen sehen.
+
+          Die Familie ist erfunden. Was sie erlebt, gab es so in Rom.
+
+          **Auf dieser Seite lernst du** die wichtigsten Orte Roms kennen: wo sie lagen und wozu die Römer sie
+          brauchten.
+      - type: single-choice
+        id: stadt-einstieg
+        text: "Mārcus geht jeden Morgen aufs Forum: Dort kauft man ein, trifft Leute und klärt Streit vor Gericht. Welcher Ort in einer Stadt heute ist am ähnlichsten?"
+        options:
+          - text: Fußballstadion
+            correct: false
+            info: Im Stadion schaut man Spiele an. Man kauft dort nicht ein und klärt keinen Streit vor Gericht.
+          - text: Marktplatz mit Rathaus
+            correct: true
+            info: Am Marktplatz kauft man ein, trifft Leute, und im Rathaus wird über die Stadt entschieden. So ein Treffpunkt für alles war auch das Forum.
+          - text: Hallenbad
+            correct: false
+            info: Ins Bad geht man zum Schwimmen und Erholen. Einkaufen und Gericht gehören nicht dazu.
+        explanation: Das Forum war die Mitte der Stadt. Ein Marktplatz mit Rathaus hat heute ähnliche Aufgaben.
+
+  - type: section
+    id: erklaerung
+    title: Fünf Orte auf dem Stadtplan
+    blocks:
+      - type: text
+        text: |
+          Der Stadtplan zeigt die Mitte Roms von oben. Links fließt der *Tiberis*, der Tiber. Grün sind Hügel,
+          beige die Bauten. Der Plan ist vereinfacht und nicht maßstabsgetreu. Folge den Nummern 1 bis 5.
+      - type: labelled-figure
+        image: images/stadtplan-1.svg
+        alt: "Vereinfachter Stadtplan der Mitte Roms. Links der Fluss Tiber. 1 Kapitol, ein Hügel mit Tempel. 2 Forum Romanum, ein Platz rechts daneben. 3 Palatin, ein Hügel unter dem Forum. 4 Circus Maximus, eine lange Rennbahn unten. 5 Amphitheater, ein ovaler Bau rechts."
+        caption: Die Mitte Roms um 110 n. Chr. Der Plan zeigt nur die Lage, keine echten Größen.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+        labels:
+          - { x: 31, y: 18, text: Capitōlium – Kapitol }
+          - { x: 54, y: 36, text: Forum Rōmānum }
+          - { x: 50, y: 66, text: Palātium – Palatin }
+          - { x: 50, y: 84, text: Circus Maximus }
+          - { x: 83, y: 46, text: Amphitheātrum Flāvium – Amphitheater }
+      - type: text
+        text: |
+          1. Auf dem **Kapitol** (*Capitōlium*) stand der wichtigste Tempel Roms, der Tempel des Iuppiter.
+          2. Das **Forum Romanum** war die Mitte der Stadt: Markt, Gericht, Versammlungen und Tempel an einem Platz.
+          3. Auf dem **Palatin** (*Palātium*) wohnte der Kaiser in seinem Palast.
+          4. Im **Circus Maximus** fuhren Wagen mit Pferden um die Wette. Weit über 100 000 Menschen sahen zu.
+          5. Im **Amphitheater** (*Amphitheātrum Flāvium*) kämpften Gladiatoren. Es war im Jahr 80 n. Chr. fertig
+             und hatte Platz für etwa 50 000 Menschen.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              **Circus** = lange Rennbahn für Wagenrennen. **Amphitheater** = ovale Arena für Kämpfe.
+              Den Namen „Kolosseum“ bekam das Amphitheater erst im Mittelalter.
+
+  - type: section
+    id: damals-heute
+    title: Damals und heute
+    blocks:
+      - type: table
+        caption: Orte in Rom und Orte, die heute ähnliche Aufgaben haben
+        header: [Rom um 110 n. Chr., Heute]
+        rows:
+          - [Forum Rōmānum, "Marktplatz, Rathaus, Gericht"]
+          - [Circus Maximus, Rennstrecke]
+          - [Amphitheater, Stadion oder Arena]
+          - [Palātium, Amtssitz eines Staatsoberhaupts]
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Orte in Rom
+        languages: { source: de, target: la }
+        entries:
+          - { target: Rōma, source: Rom, gender: f }
+          - { target: forum, source: "Marktplatz, Platz", gender: n }
+          - { target: Capitōlium, source: Kapitol, gender: n }
+          - { target: Palātium, source: Palatin, gender: n }
+          - { target: Tiberis, source: Tiber, gender: m }
+          - { target: Circus Maximus, source: Circus Maximus (Rennbahn), gender: m }
+          - { target: Amphitheātrum Flāvium, source: Amphitheater (Kolosseum), gender: n }
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: stadt-orte-zuordnen
+        text: Was geschah an welchem Ort? Ordne zu.
+        pairs:
+          - { left: Forum Rōmānum, right: "Markt, Gericht, Versammlungen" }
+          - { left: Circus Maximus, right: Wagenrennen }
+          - { left: Amphitheater, right: Kämpfe von Gladiatoren }
+          - { left: Kapitol, right: Tempel des Iuppiter }
+          - { left: Palatin, right: Palast des Kaisers }
+        explanation: "Das Forum war der Platz für alles Öffentliche. Im Circus fuhren Wagen, im Amphitheater kämpften Gladiatoren. Auf dem Kapitol stand der Tempel des Iuppiter, auf dem Palatin wohnte der Kaiser."
+      - type: single-choice
+        id: stadt-plan-circus
+        text: "Cornēlia will am Nachmittag ein Wagenrennen sehen. Zu welchem Buchstaben auf dem Plan muss sie gehen?"
+        material:
+          - type: labelled-figure
+            image: images/stadtplan-1.svg
+            alt: "Derselbe Stadtplan mit Buchstaben statt Namen: A ein Hügel mit Tempel links oben, B ein Platz rechts daneben, C ein Hügel darunter, D eine lange Bahn unten, E ein ovaler Bau rechts."
+            caption: Der Stadtplan mit Buchstaben.
+            source: eigene Zeichnung
+            licence: CC-BY-4.0
+            legend: false
+            labels:
+              - { x: 31, y: 18, text: Kapitol, marker: A }
+              - { x: 54, y: 36, text: Forum Romanum, marker: B }
+              - { x: 50, y: 66, text: Palatin, marker: C }
+              - { x: 50, y: 84, text: Circus Maximus, marker: D }
+              - { x: 83, y: 46, text: Amphitheater, marker: E }
+        options:
+          - text: E
+            correct: false
+            info: E ist das ovale Amphitheater. Dort kämpften Gladiatoren, Wagen fuhren dort nicht.
+          - text: B
+            correct: false
+            info: B ist das Forum, der Platz für Markt und Gericht. Für ein Rennen ist er zu klein.
+          - text: D
+            correct: true
+            info: D ist die lange Bahn, der Circus Maximus. Dort fuhren die Wagenrennen.
+          - text: C
+            correct: false
+            info: C ist der Palatin, ein Hügel mit dem Palast des Kaisers.
+        explanation: Wagenrennen brauchen eine lange Bahn. Die lag im Circus Maximus zwischen zwei Hügeln.
+      - type: true-false
+        id: stadt-name-kolosseum
+        text: Die Römer nannten ihr Amphitheater schon „Kolosseum“.
+        answer: false
+        explanation: Die Römer sagten Amphitheātrum Flāvium. Der Name „Kolosseum“ kam erst im Mittelalter auf.
+      - type: language-task
+        id: stadt-namen-schreiben
+        languages: { source: de, target: la }
+        task: Schreibe den lateinischen Namen. Längezeichen (ā, ē …) musst du nicht schreiben.
+        form: { accents: ok, case: ok }
+        items:
+          - source: Kapitol
+            target: Capitōlium
+            mistakes:
+              - answer: Kapitolium
+                message: Im Lateinischen schreibt man den K-Laut mit C.
+          - source: Palatin
+            target: Palātium
+            mistakes:
+              - answer: Palatin
+                message: Das ist der deutsche Name. Der lateinische endet auf -ium.
+          - source: Tiber
+            target: Tiberis
+            mistakes:
+              - answer: Tiber
+                message: Das ist der deutsche Name. Der lateinische hat noch zwei Buchstaben am Ende.
+        explanation: Viele deutsche Namen kommen von den lateinischen. Kapitol kommt von Capitōlium, Palatin von Palātium.
+      - type: single-choice
+        id: stadt-haendler
+        text: "Ein Händler kommt mit Getreide nach Rom. Er will es verkaufen und danach einen Streit mit einem Kunden vor Gericht klären. Wohin geht er?"
+        options:
+          - text: In den Circus Maximus
+            correct: false
+            info: Der Circus war eine Rennbahn. Dort gab es weder Markt noch Gericht.
+          - text: Auf den Palatin
+            correct: false
+            info: Auf dem Palatin wohnte der Kaiser. Händler und Gerichte waren unten auf dem Forum.
+          - text: Ins Amphitheater
+            correct: false
+            info: Im Amphitheater sah man Kämpfe. Gehandelt und Recht gesprochen wurde dort nicht.
+          - text: Aufs Forum Romanum
+            correct: true
+            info: Auf dem Forum gab es Markt und Gericht an einem Platz. Dort kann er beides erledigen.
+        explanation: Das Forum war Markt und Gericht zugleich. Darum war dort immer viel los.
+      - type: text
+        text: |
+          **Geschafft:** Du kennst jetzt fünf wichtige Orte Roms. Auf dem Weg zum Amphitheater entdeckt Lūcius
+          über den Eingängen seltsame Zeichen: XXIII, XXIV … Was bedeuten sie? Das erfährst du auf der nächsten Seite.
