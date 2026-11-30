@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t">
+  <title id="t">Cornēlia und Valeria sitzen am Becken der Thermen</title>
+  <rect width="640" height="360" fill="#efe2c4"/>
+  <g fill="#e8c39e" stroke="#7a5230" stroke-width="3">
+    <path d="M20 40 h600 v170 h-600 Z"/>
+  </g>
+  <g fill="#c9b18d" stroke="#7a5230" stroke-width="3">
+    <path d="M60 210 L60 110 A50 50 0 0 1 160 110 L160 210 Z"/>
+    <path d="M270 210 L270 110 A50 50 0 0 1 370 110 L370 210 Z"/>
+    <path d="M480 210 L480 110 A50 50 0 0 1 580 110 L580 210 Z"/>
+  </g>
+  <rect x="0" y="210" width="640" height="150" fill="#d9c9a3"/>
+  <rect x="40" y="260" width="560" height="80" rx="10" fill="#7fb3d5" stroke="#1f4e6e" stroke-width="3"/>
+  <path d="M70 290 q 20 -10 40 0 t 40 0 M300 305 q 20 -10 40 0 t 40 0 M470 285 q 20 -10 40 0 t 40 0" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <!-- Cornēlia: gelbe Tunika, lange dunkle Haare mit Band -->
+  <g stroke="#333" stroke-width="3">
+    <path d="M180 262 L 192 190 L 236 190 L 248 262 Z" fill="#f1c40f"/>
+    <path d="M190 172 Q 188 210 196 214 M238 172 Q 240 210 232 214" fill="none" stroke="#3b2a1a" stroke-width="8"/>
+    <circle cx="214" cy="166" r="22" fill="#e9c4a0"/>
+    <path d="M192 162 Q 196 140 214 142 Q 232 140 236 162 Q 226 150 214 152 Q 202 150 192 162" fill="#3b2a1a"/>
+    <path d="M194 152 Q 214 146 234 152" fill="none" stroke="#c0392b" stroke-width="4"/>
+    <circle cx="207" cy="168" r="2.5" fill="#333"/><circle cx="221" cy="168" r="2.5" fill="#333"/>
+  </g>
+  <!-- Valeria: grüne Tunika, Zopf -->
+  <g stroke="#333" stroke-width="3">
+    <path d="M330 262 L 342 190 L 386 190 L 398 262 Z" fill="#3c8d4f"/>
+    <circle cx="364" cy="166" r="22" fill="#e9c4a0"/>
+    <path d="M342 162 Q 346 140 364 142 Q 382 140 386 162 Q 376 150 364 152 Q 352 150 342 162" fill="#3b2a1a"/>
+    <path d="M386 162 Q 398 178 392 204" fill="none" stroke="#3b2a1a" stroke-width="7"/>
+    <circle cx="357" cy="168" r="2.5" fill="#333"/><circle cx="371" cy="168" r="2.5" fill="#333"/>
+  </g>
+</svg>

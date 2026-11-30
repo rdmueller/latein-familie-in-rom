@@ -230,7 +230,7 @@ Lernende im 1. und 2. Lateinjahr begleiten die (erfundene) Familie des Mārcus C
       change: change the pattern first.
       Creator: Musterseite: Ja, freigegeben – bau die übrigen vier Seiten nach diesem Muster. Kleinigkeit: Beim Kapitol optional „Tempel des Jupiter (zusammen mit Juno und Minerva)“ – nicht abfragen.
 - [x] Seite tag-in-rom/zahlen bauen: Bögen-SVG, Datendatei zahlen.yaml mit generated-Übung, Subtraktionsregel und Grenzen.
-- [ ] Seite tag-in-rom/alltag bauen: Stadtplan 2 mit Thermen, Thermen, Circus, Gladiatoren, Kapitel-Rückblick.
+- [x] Seite tag-in-rom/alltag bauen: Stadtplan 2 mit Thermen, Thermen, Circus, Gladiatoren, Kapitel-Rückblick.
 - [ ] Seite familie/familia bauen: familia-Schaubild, Hausplan 1, Vergleich mit Familien heute.
 - [ ] Seite familie/patron bauen: Hausplan 2, salutatio, Patron und Klient, Stände, Kapitel-Rückblick.
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
