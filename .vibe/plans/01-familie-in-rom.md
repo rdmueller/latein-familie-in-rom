@@ -225,10 +225,15 @@ Lernende im 1. und 2. Lateinjahr begleiten die (erfundene) Familie des Mārcus C
 - [x] Musterseite tag-in-rom/stadt bauen: Einstieg mit Szene, Stadtplan 1, damals-heute, Wörter, 5 Übungen; Startseite und app.yaml mit Hinweis, dass die Figuren erfunden sind. Zeigt das Muster aller Seiten.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] (skipped: doppelt: von Hand eingetragen, ersetzt durch die Aufgabe davor) Musterseite `tag-in-rom/stadt`: Einstieg, Stadtplan 1, Vergleich, Wörter, 5 Übungen; Startseite mit Hinweis „Figuren erfunden“. Zeigt das Muster aller Seiten.
-- [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
+- [x] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+      Creator: Musterseite: Ja, freigegeben – bau die übrigen vier Seiten nach diesem Muster. Kleinigkeit: Beim Kapitol optional „Tempel des Jupiter (zusammen mit Juno und Minerva)“ – nicht abfragen.
+- [ ] Seite tag-in-rom/zahlen bauen: Bögen-SVG, Datendatei zahlen.yaml mit generated-Übung, Subtraktionsregel und Grenzen.
+- [ ] Seite tag-in-rom/alltag bauen: Stadtplan 2 mit Thermen, Thermen, Circus, Gladiatoren, Kapitel-Rückblick.
+- [ ] Seite familie/familia bauen: familia-Schaubild, Hausplan 1, Vergleich mit Familien heute.
+- [ ] Seite familie/patron bauen: Hausplan 2, salutatio, Patron und Klient, Stände, Kapitel-Rückblick.
+<!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [ ] Seite `tag-in-rom/zahlen` mit Bögen-SVG und Datendatei `zahlen.yaml` (generated).
 - [ ] Seite `tag-in-rom/alltag` mit Stadtplan 2 (Thermen) und Kapitel-Rückblick.
 - [ ] Seite `familie/familia` mit familia-Schaubild und Hausplan 1.
