@@ -6,7 +6,7 @@ description: Use for any content work in this app - researching, writing, extend
 # Content guide of this app
 
 „Eine Familie in Rom“: Strang-App `latein/antike-kultur` der Lernlandkarte Latein (lernapps/apps, `map/latein.yaml`).
-Auftrag: lernapps/apps#540. Erste Version = Stufe 5-6 (Kapitel 1 und 2); Kapitel 3 (7-8) und 4 (9-10) folgen als
+Auftrag: lernapps/apps#540. App-ID (Speicherschlüssel `lernapps:latein-familie-in-rom:…`, aus `name` in `package.json`) = Repo = Katalog-ID: `latein-familie-in-rom`. Erste Version = Stufe 5-6 (Kapitel 1 und 2); Kapitel 3 (7-8) und 4 (9-10) folgen als
 `increment/7-8` und `increment/9-10`.
 
 ## Curriculum
