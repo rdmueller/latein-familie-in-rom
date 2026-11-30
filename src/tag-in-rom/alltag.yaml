@@ -1,0 +1,197 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Alltag und Freizeit
+description: "Arbeit am Morgen, Thermen am Nachmittag, Wagenrennen und Gladiatoren: wie die Römer ihren Tag verbrachten."
+competencies: [alltag-und-freizeit]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Nachmittag in Rom
+    blocks:
+      - type: figure
+        image: images/szene-alltag.svg
+        alt: Ein großes Becken mit blauem Wasser in einer Halle mit Bögen. Am Rand sitzen Cornēlia in gelber und Valeria in grüner Tunika.
+        caption: Cornēlia und Valeria in den Thermen des Trajan.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Nach dem Mittag ist die Arbeit für viele Römer vorbei. Die ganze Familie Cornēlius geht in die
+          Thermen, das große Bad. Valeria kommt mit. Sie wohnt mit ihren Eltern in einer *īnsula*, einem Mietshaus
+          mit vielen kleinen Wohnungen. Ein eigenes Bad hat die Familie dort nicht.
+
+          **Auf dieser Seite lernst du**, wie die Römer ihren Tag und ihre Freizeit verbrachten.
+      - type: single-choice
+        id: alltag-einstieg
+        text: Was meinst du – wer konnte in die großen Thermen gehen?
+        options:
+          - text: Nur reiche Familien
+            correct: false
+            info: Das denken viele. Aber der Eintritt war billig, darum kamen auch einfache Leute wie Valerias Familie.
+          - text: Fast alle, denn der Eintritt war billig
+            correct: true
+            info: Die Thermen waren für fast alle da. Reiche und einfache Leute badeten dort.
+          - text: Nur Soldaten
+            correct: false
+            info: Soldaten hatten in ihren Lagern eigene Bäder. In der Stadt badeten fast alle Menschen.
+        explanation: Der Eintritt in die Thermen war billig. So konnten fast alle Römer täglich baden.
+
+  - type: section
+    id: erklaerung
+    title: Ein römischer Tag
+    blocks:
+      - type: text
+        text: |
+          **Der Tag:** Die Römer standen mit der Sonne auf. Sie teilten die helle Zeit des Tages in zwölf
+          Stunden (*hōrae*). Im Sommer war eine Stunde darum länger als im Winter. Gearbeitet wurde am Vormittag.
+          Am Nachmittag gingen viele in die Thermen. Danach gab es die *cēna*, die Hauptmahlzeit.
+
+          **Die Thermen:** Auf der *palaestra* trieb man zuerst Sport. Dann ging man von Raum zu Raum: ins
+          *tepidārium*, das nur warm war, ins *caldārium* mit heißem Wasser und zum Schluss ins *frīgidārium* mit
+          kaltem Wasser. Man traf
+          Freunde und redete. Die Thermen des Kaisers Trajan, der damals in Rom herrschte, waren 109 n. Chr. ganz neu.
+      - type: labelled-figure
+        image: images/stadtplan-2.svg
+        alt: "Der Stadtplan der Mitte Roms, jetzt mit sechs Orten. Neu ist 6, die Thermen des Trajan, ein großer Bau mit blauem Becken rechts oben, nördlich vom Amphitheater."
+        caption: Der Stadtplan wächst. Neu ist die Nummer 6, die Thermen des Trajan mit ihrem Wasserbecken.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+        labels:
+          - { x: 31, y: 18, text: Kapitol }
+          - { x: 54, y: 36, text: Forum Romanum }
+          - { x: 50, y: 66, text: Palatin }
+          - { x: 50, y: 84, text: Circus Maximus }
+          - { x: 83, y: 46, text: Amphitheater }
+          - { x: 85, y: 18, text: Thermen des Trajan }
+      - type: text
+        text: |
+          **Im Circus Maximus** fuhren Wagenlenker (*aurīgae*) meist mit vier Pferden um die Mauer in der Mitte. Es gab
+          vier Mannschaften mit Farben: die Grünen, die Blauen, die Roten und die Weißen. Die Zuschauer jubelten
+          ihrer Farbe zu, so wie heute Fans ihrem Verein.
+
+          **Im Amphitheater** kämpften Gladiatoren. Meist waren es Sklaven, Kriegsgefangene oder Verurteilte,
+          manche auch Freiwillige. Es gab auch Kämpfe gegen wilde Tiere. Nicht jeder Kampf endete tödlich;
+          viele Gladiatoren überlebten mehrere Kämpfe. Für viele Römer waren die Spiele ein Fest. Heute sind
+          solche Kämpfe verboten.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              **Thermen** waren für fast alle da, nicht nur für Reiche. **Circus** = Wagenrennen,
+              **Amphitheater** = Gladiatoren.
+
+  - type: section
+    id: damals-heute
+    title: Damals und heute
+    blocks:
+      - type: table
+        caption: Freizeit in Rom und heute
+        header: [Rom um 110 n. Chr., Heute]
+        rows:
+          - [Thermen, Schwimmbad mit Sauna]
+          - [Fans der Grünen im Circus, Fans eines Fußballvereins]
+          - [Gladiatoren kämpfen, Solche Kämpfe sind verboten]
+          - [cēna am Nachmittag, Abendessen]
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Alltag und Freizeit
+        languages: { source: de, target: la }
+        entries:
+          - { target: thermae, source: "Thermen, Badeanlage", gender: f, note: nur Mehrzahl }
+          - { target: caldārium, source: Heißbad, gender: n }
+          - { target: tepidārium, source: Warmbad, gender: n }
+          - { target: frīgidārium, source: Kaltbad, gender: n }
+          - { target: palaestra, source: Sportplatz, gender: f }
+          - { target: aurīga, source: Wagenlenker, gender: m }
+          - { target: gladiātor, source: "Gladiator, Schwertkämpfer", gender: m }
+          - { target: cēna, source: Hauptmahlzeit, gender: f }
+          - { target: hōra, source: Stunde, gender: f }
+          - { target: īnsula, source: Mietshaus, gender: f }
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: alltag-raeume
+        text: Ordne jedem Teil der Thermen zu, was man dort tat.
+        pairs:
+          - { left: caldārium, right: im heißen Wasser baden }
+          - { left: tepidārium, right: sich im Warmen ausruhen }
+          - { left: frīgidārium, right: sich kalt abkühlen }
+          - { left: palaestra, right: Sport treiben }
+        explanation: "caldārium = heiß, tepidārium = warm, frīgidārium = kalt, palaestra = Sportplatz."
+      - type: ordering
+        id: alltag-tag
+        text: Bringe den Tag von Mārcus in die richtige Reihenfolge.
+        items:
+          - Bei Sonnenaufgang aufstehen
+          - Am Vormittag aufs Forum gehen
+          - Am Nachmittag in die Thermen gehen
+          - Danach die cēna essen
+        explanation: Die Römer arbeiteten am Vormittag. Am Nachmittag kam das Bad, danach die Hauptmahlzeit, die cēna.
+      - type: true-false
+        id: alltag-gladiatoren
+        text: Jeder Kampf von Gladiatoren endete mit dem Tod eines Kämpfers.
+        answer: false
+        hint: Lies noch einmal, was der Text über das Amphitheater sagt.
+        explanation: Nicht jeder Kampf endete tödlich. Viele Gladiatoren überlebten mehrere Kämpfe.
+      - type: single-choice
+        id: alltag-farben
+        text: "Cornēlia erzählt Valeria: „Beim letzten Mal habe ich mit einem grünen Band den Grünen zugejubelt.“ Was hat sie angeschaut?"
+        options:
+          - text: Einen Kampf von Gladiatoren
+            correct: false
+            info: Gladiatoren kämpften im Amphitheater. Die Mannschaften mit Farben gab es beim Wagenrennen.
+          - text: Ein Wagenrennen im Circus Maximus
+            correct: true
+            info: Die Grünen waren eine der vier Mannschaften im Circus. Ihre Fans jubelten ihnen zu.
+          - text: Ein Spiel auf der palaestra
+            correct: false
+            info: Auf der palaestra trieb man selbst Sport. Mannschaften mit Fans gab es dort nicht.
+        explanation: Grün, Blau, Rot und Weiß waren die Farben der Mannschaften beim Wagenrennen.
+      - type: language-task
+        id: alltag-luecken
+        languages: { source: de, target: la }
+        mode: gap
+        task: "Setze das lateinische Wort ein. Längezeichen (ā, ē …) musst du nicht schreiben."
+        form: { accents: ok, case: ok }
+        items:
+          - cue: kaltes Bad
+            target: Nach dem Schwitzen springt Lūcius ins [frīgidārium].
+            mistakes:
+              - answer: caldarium
+                message: Im caldārium war das Wasser heiß. Gesucht ist das kalte Bad.
+              - answer: tepidarium
+                message: Das tepidārium war nur warm. Gesucht ist das kalte Bad.
+          - cue: Wagenlenker
+            target: Der [aurīga] der Grünen gewinnt das Rennen.
+            mistakes:
+              - answer: gladiator
+                message: Ein gladiātor kämpfte im Amphitheater. Gesucht ist der Wagenlenker.
+          - cue: Hauptmahlzeit
+            target: Zu Hause wartet schon die [cēna].
+        explanation: frīgidārium = Kaltbad, aurīga = Wagenlenker, cēna = Hauptmahlzeit.
+      - type: single-choice
+        id: alltag-insula
+        text: Valeria geht fast jeden Tag in die Thermen. Was ist der wichtigste Grund?
+        options:
+          - text: Kinder mussten jeden Tag in die Thermen.
+            correct: false
+            info: Eine solche Pflicht gab es nicht. Die Familien gingen freiwillig.
+          - text: Ihre Wohnung in der īnsula hat kein Bad, und der Eintritt ist billig.
+            correct: true
+            info: Viele Wohnungen in den Mietshäusern hatten kein Bad. Die Thermen waren billig und für alle da.
+          - text: In den Thermen gibt es Wagenrennen.
+            correct: false
+            info: Wagenrennen gab es im Circus Maximus, nicht in den Thermen.
+        explanation: Wer in einer kleinen Wohnung lebte, badete in den Thermen. Das war billig und man traf dort Leute.
+      - type: text
+        text: |
+          **Das kannst du jetzt:** Du kennst die wichtigsten Orte Roms, liest römische Zahlen und weißt, wie die
+          Römer ihren Tag verbrachten. Am nächsten Morgen warten früh Männer vor der Tür der Cornēlier. Wer sind sie –
+          und wer gehört eigentlich alles zur Familie? Das erfährst du im nächsten Kapitel.

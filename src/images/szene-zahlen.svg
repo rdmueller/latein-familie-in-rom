@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t">
+  <title id="t">Fünf Eingänge des Amphitheaters mit den Zahlen L, LI, LII, LIII und LIIII, davor zwei Kinder</title>
+  <rect width="640" height="400" fill="#dcecf5"/>
+  <rect x="10" y="40" width="620" height="270" fill="#e8c39e" stroke="#7a5230" stroke-width="3"/>
+  <rect x="20" y="70" width="112" height="36" fill="#efe2c4" stroke="#7a5230" stroke-width="2"/>
+  <text x="76" y="98" font-family="serif" font-size="28" text-anchor="middle" fill="#222">L</text>
+  <path d="M34 300 L34 160 A42 42 0 0 1 118 160 L118 300 Z" fill="#5b4632"/>
+  <rect x="142" y="70" width="112" height="36" fill="#efe2c4" stroke="#7a5230" stroke-width="2"/>
+  <text x="198" y="98" font-family="serif" font-size="28" text-anchor="middle" fill="#222">LI</text>
+  <path d="M156 300 L156 160 A42 42 0 0 1 240 160 L240 300 Z" fill="#5b4632"/>
+  <rect x="264" y="70" width="112" height="36" fill="#efe2c4" stroke="#7a5230" stroke-width="2"/>
+  <text x="320" y="98" font-family="serif" font-size="28" text-anchor="middle" fill="#222">LII</text>
+  <path d="M278 300 L278 160 A42 42 0 0 1 362 160 L362 300 Z" fill="#5b4632"/>
+  <rect x="386" y="70" width="112" height="36" fill="#efe2c4" stroke="#7a5230" stroke-width="2"/>
+  <text x="442" y="98" font-family="serif" font-size="28" text-anchor="middle" fill="#222">LIII</text>
+  <path d="M400 300 L400 160 A42 42 0 0 1 484 160 L484 300 Z" fill="#5b4632"/>
+  <rect x="508" y="70" width="112" height="36" fill="#efe2c4" stroke="#7a5230" stroke-width="2"/>
+  <text x="564" y="98" font-family="serif" font-size="28" text-anchor="middle" fill="#222">LIIII</text>
+  <path d="M522 300 L522 160 A42 42 0 0 1 606 160 L606 300 Z" fill="#5b4632"/>
+  <rect y="300" width="640" height="100" fill="#d9c9a3"/>
+  <!-- Lūcius -->
+  <g stroke="#333" stroke-width="3">
+    <path d="M200 395 L 212 315 L 254 315 L 266 395 Z" fill="#c0392b"/>
+    <circle cx="233" cy="292" r="22" fill="#e9c4a0"/>
+    <path d="M212 285 Q 218 264 233 268 Q 248 264 254 285 Q 246 274 233 276 Q 220 274 212 285" fill="#7a4a24"/>
+    <circle cx="226" cy="294" r="2.5" fill="#333"/><circle cx="240" cy="294" r="2.5" fill="#333"/>
+  </g>
+  <!-- Valeria mit Tonmarke -->
+  <g stroke="#333" stroke-width="3">
+    <path d="M330 395 L 342 312 L 386 312 L 398 395 Z" fill="#3c8d4f"/>
+    <circle cx="364" cy="288" r="22" fill="#e9c4a0"/>
+    <path d="M342 284 Q 346 262 364 264 Q 382 262 386 284 Q 376 272 364 274 Q 352 272 342 284" fill="#3b2a1a"/>
+    <path d="M386 284 Q 398 300 392 326" fill="none" stroke="#3b2a1a" stroke-width="7"/>
+    <circle cx="357" cy="290" r="2.5" fill="#333"/><circle cx="371" cy="290" r="2.5" fill="#333"/>
+    <path d="M398 330 L 430 316" stroke="#e9c4a0" stroke-width="8"/>
+    <rect x="428" y="300" width="30" height="22" rx="4" fill="#b5651d"/>
+  </g>
+</svg>

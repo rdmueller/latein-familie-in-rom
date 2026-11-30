@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ein Tag in der Stadt Rom
+summary: Mit Lūcius, Cornēlia und Valeria durch Rom – vom Forum über die Zahlen am Amphitheater bis in die Thermen.
+pages: [stadt, zahlen, alltag]
+selfAssessment:
+  pages:
+    - exercises:
+        - /tag-in-rom/stadt/#stadt-orte-zuordnen
+        - /tag-in-rom/stadt/#stadt-plan-palatin
+        - /tag-in-rom/stadt/#stadt-einkauf
+    - exercises:
+        - /tag-in-rom/zahlen/#zahlen-lesen
+        - /tag-in-rom/zahlen/#zahlen-lesen
+        - /tag-in-rom/zahlen/#zahlen-schreiben
+    - exercises:
+        - /tag-in-rom/alltag/#alltag-raeume
+        - /tag-in-rom/alltag/#alltag-tag
+        - /tag-in-rom/alltag/#alltag-luecken

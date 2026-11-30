@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: latein/antike-kultur
+title: Eine Familie in Rom
+intro: |
+  Wie lebten die Menschen im alten Rom? Begleite die Familie des *Mārcus Cornēlius* durch die Stadt, ins Bad und in
+  ihr Haus. Auf jeder Seite vergleichst du das Leben damals mit deinem Leben heute.
+
+  Die Familie ist erfunden. Was sie erlebt, gab es so in Rom um 110 n. Chr. Für das 1. und 2. Lernjahr Latein.
+languages: [de]
+chapters: [tag-in-rom, familie]
+tutor:
+  rules: |
+    Die Familie des Mārcus Cornēlius ist erfunden; alles andere stammt aus Quellen. Lateinische Wörter schreibst du
+    mit Längezeichen (ā, ē, ī, ō, ū); die Lernenden müssen sie beim Schreiben nicht setzen. Bleib beim Alltag in Rom
+    um 110 n. Chr.: keine Politik, keine Ämter, keine Jahreszahlen der Ständekämpfe, keine Götter über den Ort
+    hinaus. Rollen von Männern, Frauen und Kindern erklärst du aus ihrer Zeit, ohne sie zu bewerten.
+sources:
+  - title: Lernlandkarte Latein, Strang Antike Kultur (lernapps.net)
+    url: https://github.com/lernapps/apps/blob/main/map/latein.yaml
+  - title: Kolosseum (Wikipedia)
+    url: https://de.wikipedia.org/wiki/Kolosseum
+  - title: Circus Maximus (Wikipedia)
+    url: https://de.wikipedia.org/wiki/Circus_Maximus
+  - title: Forum Romanum (Wikipedia)
+    url: https://de.wikipedia.org/wiki/Forum_Romanum
+  - title: Kapitol (Rom) (Wikipedia)
+    url: https://de.wikipedia.org/wiki/Kapitol_(Rom)
+  - title: Thermen (Wikipedia)
+    url: https://de.wikipedia.org/wiki/Thermen
+  - title: Wiktionary, lateinische Einträge mit Längezeichen
+    url: https://en.wiktionary.org/wiki/Wiktionary:Main_Page

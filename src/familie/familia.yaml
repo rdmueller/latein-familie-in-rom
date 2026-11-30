@@ -1,0 +1,186 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die römische familia
+description: "Wer zur familia gehörte: pater familiās, Frau, Kinder und Sklaven – und was heute anders ist."
+competencies: [roemische-familie]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Rundgang durchs Haus
+    blocks:
+      - type: text
+        text: |
+          Am nächsten Morgen kommt Valeria früh mit ihrem Vater. Er wartet mit anderen Männern vor der Tür, Valeria
+          darf schon hinein zu Cornēlia. Cornēlia zeigt ihr das Haus. Dabei begegnen sie Cornēlias Mutter
+          *Caecilia* und *Syrus*, einem Sklaven des Hauses. „Wer gehört bei euch alles zur Familie?“, fragt Valeria.
+
+          **Auf dieser Seite lernst du**, wer zur römischen *familia* gehörte und was heute anders ist.
+      - type: true-false
+        id: familia-einstieg
+        text: "Was meinst du: Bei den Römern gehörten auch die Sklaven des Hauses zur familia."
+        answer: true
+        explanation: Zur römischen familia gehörten alle im Haus des Familienoberhaupts, auch die Sklaven.
+
+  - type: section
+    id: erklaerung
+    title: Alle unter einem Familienoberhaupt
+    blocks:
+      - type: text
+        text: |
+          Das Haus der Cornēlier ist eine *domus*, ein großes Stadthaus. Nur reiche Familien konnten so wohnen.
+          Man betritt es durch einen schmalen Eingang und kommt ins *ātrium*, eine hohe Halle. Durch eine Öffnung im
+          Dach fällt Regen in ein Wasserbecken, das *impluvium*. An den Seiten liegen kleine Schlafräume.
+      - type: labelled-figure
+        image: images/hausplan-1.svg
+        alt: "Hausplan einer domus von oben. Unten 1 der schmale Eingang. In der Mitte 2 das ātrium, eine große Halle. Darin 3 das impluvium, ein blaues Becken. Links und rechts je drei kleine Schlafräume. Oben ein hinterer Teil, der noch nicht beschrieben ist."
+        caption: Der Hausplan der Cornēlier, Teil 1. Den hinteren Teil lernst du auf der nächsten Seite kennen.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+        labels:
+          - { x: 50, y: 88, text: Eingang }
+          - { x: 50, y: 37, text: ātrium (Halle) }
+          - { x: 50, y: 52, text: impluvium (Wasserbecken) }
+          - { x: 20, y: 54, text: Schlafräume }
+      - type: text
+        text: |
+          Die römische *familia* war mehr als Eltern und Kinder. Zu ihr gehörten alle im Haus des **pater familiās**,
+          des Familienoberhaupts: seine Frau, seine Kinder, die Kinder seiner Söhne und die Sklaven. Unter seiner
+          Gewalt standen die Kinder, die Enkel von den Söhnen und die Sklaven. Gewalt heißt hier: Er durfte über sie
+          bestimmen. Über seine Frau bestimmte nach dem Gesetz meist weiter ihr eigener Vater. Im Haus lebte sie
+          trotzdem mit ihrem Mann und gehörte zur Hausgemeinschaft.
+      - type: figure
+        image: images/familia.svg
+        alt: "Schaubild: Oben Mārcus Cornēlius, pater familiās, daneben mit gestrichelter Linie seine Frau Caecilia (mātrōna). Von Mārcus führen Linien nach unten zu Cornēlia (fīlia), Lūcius (fīlius) und Syrus (servus)."
+        caption: Die familia des Mārcus Cornēlius. Die gestrichelte Linie führt zu seiner Frau Caecilia. Die durchgezogenen Linien führen zu allen, über die er bestimmt.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Nach dem Gesetz hatte der pater familiās sehr viel Macht, sogar über Leben und Tod. Im Alltag war sie
+          begrenzt: Er fragte Verwandte um Rat, und die Leute achteten darauf, was er tat. Auch erwachsene Söhne
+          und Töchter blieben unter seiner Gewalt, solange er lebte – außer er entließ sie daraus.
+
+          Die **mātrōna** Caecilia, Mārcus’ Frau und die Mutter von Cornēlia und Lūcius, führt den Haushalt. Sie teilt den Sklaven die Arbeit zu und erzieht die kleinen
+          Kinder. Frauen hatten in Rom keine politischen Rechte und durften keine Ämter haben. So war die Ordnung dieser Zeit.
+
+          Sklaven wie Syrus galten als Besitz ihres Herrn. Wie sie lebten, erzählt ein späteres Kapitel.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              **familia** heißt nicht einfach „Familie“: Gemeint sind alle im Haus des pater familiās,
+              auch die Sklaven.
+
+  - type: section
+    id: damals-heute
+    title: Damals und heute
+    blocks:
+      - type: table
+        caption: Die familia in Rom und Familien heute
+        header: [Rom um 110 n. Chr., Heute]
+        rows:
+          - [Der Vater bestimmt über Kinder und Sklaven, Eltern entscheiden gemeinsam]
+          - [Sklaven gehören dazu, Sklaverei ist heute überall verboten]
+          - [Söhne bleiben unter der Gewalt des Vaters, Mit 18 Jahren ist man volljährig]
+          - [Frauen haben keine politischen Rechte, Frauen und Männer haben gleiche Rechte]
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Die familia
+        languages: { source: de, target: la }
+        entries:
+          - { target: familia, source: "Hausgemeinschaft, Familie", gender: f }
+          - { target: pater familiās, source: Familienoberhaupt, gender: m }
+          - { target: mātrōna, source: "Ehefrau, Hausherrin", gender: f }
+          - { target: fīlius, source: Sohn, gender: m }
+          - { target: fīlia, source: Tochter, gender: f }
+          - { target: līberī, source: Kinder, gender: m, note: nur Mehrzahl }
+          - { target: servus, source: Sklave, gender: m, note: "serva = Sklavin" }
+          - { target: domus, source: "Stadthaus (einer reichen Familie)", gender: f }
+          - { target: ātrium, source: "Halle, Empfangsraum", gender: n }
+          - { target: impluvium, source: Wasserbecken, gender: n }
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: familia-begriffe
+        text: Welches deutsche Wort passt zum lateinischen?
+        pairs:
+          - { left: pater familiās, right: Familienoberhaupt }
+          - { left: mātrōna, right: Hausherrin }
+          - { left: fīlia, right: Tochter }
+          - { left: servus, right: Sklave }
+          - { left: impluvium, right: Wasserbecken }
+        explanation: "pater familiās = Familienoberhaupt, mātrōna = Hausherrin, fīlia = Tochter, servus = Sklave, impluvium = Wasserbecken."
+      - type: multiple-choice
+        id: familia-aemilius
+        text: "Im Haus des Quīntus Aemilius leben sein Sohn Pūblius, seine Tochter Aemilia und der Sklave Fēlīx. Zu Besuch sind ein Nachbar und ein Freund von Pūblius. Wer gehört zur familia des Quīntus? Wähle alle passenden."
+        options:
+          - text: Pūblius, der Sohn
+            correct: true
+            info: Der Sohn steht unter der Gewalt seines Vaters und gehört zur familia.
+          - text: Der Nachbar
+            correct: false
+            info: Der Nachbar hat sein eigenes Haus und gehört zu einer anderen familia.
+          - text: Fēlīx, der Sklave
+            correct: true
+            info: Auch Sklaven gehörten zur familia ihres Herrn.
+          - text: Aemilia, die Tochter
+            correct: true
+            info: Die Tochter steht unter der Gewalt ihres Vaters und gehört zur familia.
+          - text: Der Freund von Pūblius
+            correct: false
+            info: Ein Freund ist nur zu Besuch. Er gehört zu einer anderen familia.
+        explanation: Kinder und Sklaven stehen unter der Gewalt des Quīntus und gehören zu seiner familia. Besucher nicht.
+      - type: language-task
+        id: familia-schreiben
+        languages: { source: de, target: la }
+        task: "Schreibe das lateinische Wort. Längezeichen (ā, ē …) musst du nicht schreiben."
+        form: { accents: ok, case: ok }
+        items:
+          - source: Sohn
+            target: fīlius
+            mistakes:
+              - answer: filia
+                message: "filia ist die Tochter. Der Sohn endet auf -us."
+          - source: Kinder
+            target: līberī
+            mistakes:
+              - answer: filii
+                message: fīliī sind nur die Söhne. Für alle Kinder gibt es ein eigenes Wort.
+          - source: Halle
+            target: ātrium
+            mistakes:
+              - answer: impluvium
+                message: Das impluvium ist das Wasserbecken in der Halle. Gesucht ist die Halle selbst.
+        explanation: "fīlius = Sohn, līberī = Kinder, ātrium = Halle."
+      - type: true-false
+        id: familia-sohn
+        text: Ein erwachsener Sohn war in Rom frei von der Gewalt seines Vaters.
+        answer: false
+        hint: Lies nach, wie lange Söhne unter der Gewalt des Vaters blieben.
+        explanation: Söhne blieben unter der Gewalt des pater familiās, solange er lebte – auch als Erwachsene, außer er entließ sie.
+      - type: single-choice
+        id: familia-heute
+        text: Was ist in Familien heute anders als in der römischen familia?
+        options:
+          - text: Der Vater bestimmt allein über alle im Haus.
+            correct: false
+            info: So war es in Rom. Heute entscheiden die Eltern gemeinsam, und Kinder haben eigene Rechte.
+          - text: Mutter und Vater haben die gleichen Rechte.
+            correct: true
+            info: Heute haben Mutter und Vater die gleichen Rechte. In Rom bestimmte der pater familiās.
+          - text: Ein erwachsener Sohn steht unter der Gewalt seines Vaters.
+            correct: false
+            info: So war es in Rom. Heute ist man mit 18 Jahren volljährig.
+        explanation: In Rom hatte der pater familiās die Macht. Heute sind Mutter und Vater gleichberechtigt.
+      - type: text
+        text: |
+          **Geschafft:** Du weißt jetzt, wer zur römischen familia gehörte. Jetzt öffnet Syrus die Tür. Die
+          wartenden Männer kommen ins ātrium, auch Valerias Vater. Sie wollen Mārcus begrüßen. Warum? Das erfährst du auf der nächsten
+          Seite.
