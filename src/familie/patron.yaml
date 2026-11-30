@@ -16,7 +16,7 @@ blocks:
       - type: text
         text: |
           Jeden Morgen kommen Männer ins Haus der Cornēlier, auch Valerias Vater *Sextus Valerius*. Er ist Bäcker
-          und gehört zum einfachen Volk Roms. Sextus ist ein *cliēns* von Mārcus, Mārcus ist sein *patrōnus*.
+          und ein einfacher Bürger, ein Plebejer. Sextus ist ein *cliēns* von Mārcus, Mārcus ist sein *patrōnus*.
 
           **Auf dieser Seite lernst du**, was patrōnus und cliēns einander gaben und was die Stände der Patrizier
           und Plebejer waren.
@@ -42,10 +42,10 @@ blocks:
       - type: text
         text: |
           Der Morgenbesuch heißt *salūtātiō*. Die Klienten warten früh vor der Tür. Dann empfängt Mārcus sie im
-          ātrium, vor seinem Arbeitszimmer, dem *tablīnum*. Der Hausplan wächst um diesen Raum.
+          ātrium, vor seinem Arbeitszimmer, dem *tablīnum*. Sie erzählen ihm ihre Sorgen oder bitten um Hilfe. Der Hausplan wächst um diesen Raum.
       - type: labelled-figure
         image: images/hausplan-2.svg
-        alt: "Hausplan der domus von oben, jetzt mit dem tablīnum. 1 Eingang unten, davor Punkte für wartende Klienten. 2 ātrium in der Mitte. 3 impluvium. 4 tablīnum, ein Raum oben in der Mitte, hinter dem ātrium."
+        alt: "Hausplan der domus von oben, jetzt mit dem tablīnum. 1 Eingang unten, davor Punkte für wartende Klienten. 2 ātrium in der Mitte. 3 impluvium. 4 Schlafräume an den Seiten. 5 tablīnum, ein Raum oben in der Mitte, hinter dem ātrium."
         caption: Der Hausplan, Teil 2. Neu ist das tablīnum. Die Punkte vor dem Eingang sind wartende Klienten.
         source: eigene Zeichnung
         licence: CC-BY-4.0
@@ -53,6 +53,7 @@ blocks:
           - { x: 50, y: 88, text: Eingang }
           - { x: 50, y: 37, text: ātrium }
           - { x: 50, y: 52, text: impluvium }
+          - { x: 20, y: 54, text: Schlafräume }
           - { x: 50, y: 18, text: tablīnum (Arbeitszimmer) }
       - type: table
         caption: Was patrōnus und cliēns einander gaben
@@ -66,10 +67,10 @@ blocks:
           Je mehr Klienten einen Mann begleiteten, desto angesehener war er. Das Verhältnis ging oft vom Vater auf
           den Sohn über.
 
-          **Die Stände:** In der frühen Zeit Roms gab es zwei Stände. Die *patriciī* waren alte Adelsfamilien, die
+          **Die Stände:** Stände sind Gruppen von Bürgern mit unterschiedlichen Rechten. In der frühen Zeit Roms gab es zwei Stände. Die *patriciī* waren alte Adelsfamilien, die
           *plēbs* waren alle anderen Bürger. Um 110 n. Chr. war dieser Unterschied kaum noch wichtig. Mehr zählte,
           wie reich jemand war. Die Cornēlier sind eine reiche, vornehme Familie, die zu den alten Patriziern gehört.
-          Mārcus ist Senator.
+          Mārcus ist Senator, ein Mitglied des höchsten Rats in Rom. Auch der Kaiser half den Armen: Viele Bürger bekamen kostenlos Getreide.
       - type: note
         title: Merke
         blocks:
@@ -144,7 +145,7 @@ blocks:
           - Im ātrium Mārcus begrüßen
           - Mārcus von seinen Sorgen erzählen
           - Mārcus aufs Forum begleiten
-        explanation: Erst warten die Klienten, dann begrüßt Mārcus sie im ātrium. Danach begleiten sie ihn aufs Forum.
+        explanation: Erst warten die Klienten, dann begrüßen sie Mārcus im ātrium und erzählen ihm ihre Sorgen. Danach begleiten sie ihn aufs Forum.
       - type: language-task
         id: patron-luecken
         languages: { source: de, target: la }
@@ -180,7 +181,7 @@ blocks:
             info: Um 110 n. Chr. zählte vor allem, wie reich jemand war.
           - text: Plebejer durften nicht in die Thermen.
             correct: false
-            info: Die Thermen waren für fast alle da, auch für das einfache Volk.
+            info: Die Thermen waren für fast alle da, auch für Plebejer.
         explanation: Die alten Stände stammten aus der frühen Zeit Roms. Um 110 n. Chr. zählte vor allem Reichtum.
       - type: text
         text: |

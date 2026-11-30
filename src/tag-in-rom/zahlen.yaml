@@ -16,7 +16,7 @@ blocks:
       - type: text
         text: |
           Auf dem Rückweg vom Forum treffen Lūcius und sein Vater *Valeria* (10), Cornēlias Freundin. Ihr Vater hat
-          Eintrittsmarken aus Ton für die Spiele bekommen. Auf Valerias Marke steht LII. „Durch welchen Eingang
+          Eintrittsmarken aus Ton für die Spiele in ein paar Tagen bekommen. Auf Valerias Marke steht LII. „Durch welchen Eingang
           müssen wir?“, fragt sie. Über jedem Eingang steht eine Zahl – aber mit Buchstaben geschrieben.
 
           **Auf dieser Seite lernst du**, römische Zahlen zu lesen und zu schreiben.
@@ -26,17 +26,17 @@ blocks:
         options:
           - text: Auf manchen Uhren
             correct: true
-            info: Viele Kirchturm- und Wanduhren zeigen die Stunden mit römischen Zahlen.
+            info: Viele Kirchturmuhren zeigen römische Zahlen.
           - text: Auf dem Kassenzettel im Supermarkt
             correct: false
-            info: Preise stehen dort mit unseren Ziffern 0 bis 9. Mit römischen Zahlen kann man schlecht rechnen.
+            info: Preise stehen dort mit unseren Ziffern 0 bis 9.
           - text: Als Jahreszahl an alten Gebäuden
             correct: true
-            info: An Kirchen, Rathäusern und Denkmälern steht das Baujahr oft in römischen Zahlen.
+            info: An Kirchen und Denkmälern steht das Baujahr oft römisch.
           - text: Bei Kapiteln in manchen Büchern
             correct: true
-            info: Manche Bücher nummerieren ihre Kapitel mit I, II, III …
-        explanation: Römische Zahlen siehst du heute noch an Uhren, Gebäuden und in Büchern.
+            info: Manche Bücher zählen Kapitel mit I, II, III …
+        explanation: Römische Zahlen gibt es heute noch oft.
 
   - type: section
     id: erklaerung
@@ -71,8 +71,8 @@ blocks:
               **Es gibt keine Null.** Die Römer hatten kein Zeichen dafür. Die größte Zahl, die man heute mit
               den sieben Zeichen schreibt, ist MMMCMXCIX = 3999.
 
-              **Zwei Schreibweisen:** Die Römer schrieben 4 meist als IIII, manchmal als IV. Über einem Eingang steht noch heute
-              LIIII für 54. Heute ist die Form mit Abziehen üblich: LIV.
+              **Zwei Schreibweisen:** Die Römer schrieben 4 meist als IIII, manchmal als IV. Am echten Amphitheater in Rom steht über
+              einem Eingang noch heute LIIII für 54. Heute ist die Form mit Abziehen üblich: LIV.
 
   - type: section
     id: damals-heute
@@ -135,7 +135,7 @@ blocks:
         text: Die Römer hatten ein Zeichen für die Zahl Null.
         answer: false
         hint: Lies im Kasten „Merke“ nach.
-        explanation: Die Römer kannten kein Zeichen für null. Unsere Null kam viel später aus Indien über die arabische Welt nach Europa.
+        explanation: Die Römer kannten kein Zeichen für null. Die Null kam viel später aus Indien nach Europa.
       - type: language-task
         id: zahlen-schreiben
         languages: { source: de, target: la }
@@ -164,33 +164,35 @@ blocks:
             mistakes:
               - answer: MDCCCCLXXXIIII
                 message: So schrieben es die Römer manchmal auch. Heute ist die Form mit Abziehen üblich.
-        explanation: Zerlege die Zahl in Tausender, Hunderter, Zehner und Einer und schreibe jedes Stück einzeln.
+        explanation: Schreibe Tausender, Hunderter, Zehner und Einer einzeln.
       - type: single-choice
         id: zahlen-uhr
         text: Auf einer Uhr steht für die 4 nicht IV, sondern IIII. Was stimmt?
         options:
           - text: "IIII ist falsch, es muss IV heißen."
             correct: false
-            info: Heute ist IV üblich. Aber IIII ist nicht falsch, die Römer schrieben 4 oft so.
+            info: Heute ist IV üblich, aber IIII ist nicht falsch.
           - text: IIII bedeutet 6.
             correct: false
             info: Vier gleiche Zeichen zählt man zusammen, also 1 + 1 + 1 + 1 = 4.
           - text: IIII ist eine alte Schreibweise für 4.
             correct: true
             info: Die Römer schrieben 4 als IV oder als IIII. Viele Uhren nutzen bis heute IIII.
-        explanation: Beide Schreibweisen gab es schon in Rom. Heute ist die Form mit Abziehen Standard.
+        explanation: Beide Schreibweisen gab es in Rom. Heute ist IV Standard.
       - type: number
         id: zahlen-boegen
-        text: Lūcius steht vor dem Eingang XLVIII. Valerias Eingang ist LII. Um wie viele Eingänge muss er weitergehen?
+        text: Lūcius steht ein Stück weiter links vor dem Eingang XLVIII. Valerias Eingang ist LII. Um wie viele Eingänge muss er weitergehen?
         answer: 4
         tolerance: 0
         mistakes:
+          - answer: 52
+            message: 52 ist Valerias Eingang. Gefragt ist, wie viele Eingänge dazwischen liegen.
           - answer: 16
             message: "XLVIII ist nicht 68: Das X vor dem L wird abgezogen."
         hint: Rechne beide Zahlen aus und ziehe die kleinere von der größeren ab.
         explanation: XLVIII = 40 + 8 = 48 und LII = 52. 52 − 48 = 4 Eingänge.
       - type: text
         text: |
-          **Geschafft:** Du kannst römische Zahlen lesen und schreiben, mit Addieren und Abziehen. Morgen gehen
-          Lūcius und Valeria durch Eingang LII. Vorher aber geht die ganze Familie am Nachmittag ins Bad –
+          **Geschafft:** Du kannst römische Zahlen lesen und schreiben, mit Addieren und Abziehen. Bei den Spielen
+          gehen Lūcius und Valeria durch Eingang LII. Heute Nachmittag aber geht die ganze Familie ins Bad –
           auf der nächsten Seite.

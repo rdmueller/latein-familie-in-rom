@@ -48,7 +48,7 @@ blocks:
           **Die Thermen:** Auf der *palaestra* trieb man zuerst Sport. Dann ging man von Raum zu Raum: ins
           *tepidārium*, das nur warm war, ins *caldārium* mit heißem Wasser und zum Schluss ins *frīgidārium* mit
           kaltem Wasser. Man traf
-          Freunde und redete. Die Thermen des Trajan waren 109 n. Chr. ganz neu.
+          Freunde und redete. Die Thermen des Kaisers Trajan, der damals in Rom herrschte, waren 109 n. Chr. ganz neu.
       - type: labelled-figure
         image: images/stadtplan-2.svg
         alt: "Der Stadtplan der Mitte Roms, jetzt mit sechs Orten. Neu ist 6, die Thermen des Trajan, ein großer Bau mit blauem Becken rechts oben, nördlich vom Amphitheater."
@@ -142,7 +142,7 @@ blocks:
         explanation: Nicht jeder Kampf endete tödlich. Viele Gladiatoren überlebten mehrere Kämpfe.
       - type: single-choice
         id: alltag-farben
-        text: Cornēlia trägt ein grünes Band und jubelt den Grünen zu. Was schaut sie gerade an?
+        text: "Cornēlia erzählt Valeria: „Beim letzten Mal habe ich mit einem grünen Band den Grünen zugejubelt.“ Was hat sie angeschaut?"
         options:
           - text: Einen Kampf von Gladiatoren
             correct: false
@@ -163,8 +163,16 @@ blocks:
         items:
           - cue: kaltes Bad
             target: Nach dem Schwitzen springt Lūcius ins [frīgidārium].
+            mistakes:
+              - answer: caldarium
+                message: Im caldārium war das Wasser heiß. Gesucht ist das kalte Bad.
+              - answer: tepidarium
+                message: Das tepidārium war nur warm. Gesucht ist das kalte Bad.
           - cue: Wagenlenker
             target: Der [aurīga] der Grünen gewinnt das Rennen.
+            mistakes:
+              - answer: gladiator
+                message: Ein gladiātor kämpfte im Amphitheater. Gesucht ist der Wagenlenker.
           - cue: Hauptmahlzeit
             target: Zu Hause wartet schon die [cēna].
         explanation: frīgidārium = Kaltbad, aurīga = Wagenlenker, cēna = Hauptmahlzeit.
@@ -185,5 +193,5 @@ blocks:
       - type: text
         text: |
           **Das kannst du jetzt:** Du kennst die wichtigsten Orte Roms, liest römische Zahlen und weißt, wie die
-          Römer ihren Tag verbrachten. Am nächsten Morgen klopft es früh an der Tür der Cornēlier. Wer kommt da –
+          Römer ihren Tag verbrachten. Am nächsten Morgen warten früh Männer vor der Tür der Cornēlier. Wer sind sie –
           und wer gehört eigentlich alles zur Familie? Das erfährst du im nächsten Kapitel.
