@@ -277,9 +277,10 @@ Lernende im 1. und 2. Lateinjahr begleiten die (erfundene) Familie des Mārcus C
       "Finding the app".
 - [x] Fill the retrospective.
 - [x] (skipped: main nur per PR; Plan kam mit dem Merge auf main) Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Den Listing-PR bereite ich vor. Du bist bis zum Go für Kapitel 3/4 fertig.
+- [x] (skipped: main nur per PR; Plan kam mit dem Merge auf main) If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
