@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -78,6 +78,13 @@ Lernende im 1. und 2. Lateinjahr begleiten die (erfundene) Familie des Mārcus C
 
 - Bestätigt: Kolosseum eröffnet 80 n. Chr., antiker Name Amphitheātrum Flāvium, „Colosseum“ erst ab dem 8. Jh., etwa 50 000 Plätze; Eingänge nummeriert, erhalten sind XXIII bis LIIII (en: Colosseum). Circus Maximus für Wagenrennen; Platzzahl je nach Quelle 150 000 (Dionysios) bis 250 000 (Plinius) → die App sagt „weit über 100 000“. Forum: Mitte des politischen, wirtschaftlichen und religiösen Lebens. Miliarium Aureum 20 v. Chr. von Augustus. Kapitol: Tempel des Iuppiter Optimus Maximus. Trajansthermen eingeweiht 22. Juni 109 n. Chr. Thermen: caldārium, tepidārium, frīgidārium, palaestra, Eintritt günstig. Rom unter Trajan über eine Million Einwohner. Römische Zahlen: Werte, Subtraktionspaare, keine Null, IIII auf Uhren, Subtraktion in der Antike nur gelegentlich. Römische Stunden: Tag in 12 Teile von Sonnenaufgang bis -untergang, 30–90 Minuten. familia mit Frau, Kindern, Sklaven; vitae necisque potestās im Recht, im Alltag begrenzt. Klient: Morgenbesuch (salūtātiō), Begleitung, Unterstützung bei Wahlen; Patron: Einladung, Geld, Rechtshilfe; erblich. Patrizier = erblicher Adel, Plebejer = alle übrigen Bürger; Ständekämpfe etwa 494–287 v. Chr. (367 v. Chr. Hauptschritt); in der Kaiserzeit nur noch wenige Vorrechte. Cornēlier unter den Patrizierfamilien. Gladiatoren: Sklaven, Kriegsgefangene, Verurteilte, auch Freiwillige; nicht jeder Kampf tödlich, viele überlebten mehrere Kämpfe (App ohne Zahlen). īnsula: mehrstöckig, Augustus begrenzte auf 70 Fuß (≈ 20,7 m), Trajan auf 60 Fuß; Brand- und Einsturzgefahr. Ehe: gesetzliches Mindestalter 12 (Mädchen), 14 (Jungen) – auf Wunsch des Creators nicht in der ersten Version.
 - Nicht geprüft und darum nicht in der App: das Wort sportula (Seite nicht erreichbar) → „Geld oder Essen“ ohne Fachwort; Anteil der Menschen in īnsulae → „die meisten“ nur, wenn die Quelle es trägt, sonst „viele“; Alter der toga virīlis → weggelassen.
+
+**Prüfungen in Code (je ein Lernenden-Check und eine fachliche Prüfung als Lehrkraft):**
+
+- Musterseite: Getreidehandel und Volksversammlung auf dem Forum passten nicht zu 110 n. Chr. → „Läden, Gerichte, Reden, Tempel“; Planaufgabe verlangt Wissen statt Form; Farben und Formen des Plans erklärt; „Jupiter“ statt „Iuppiter“ im deutschen Text; richtige Option nicht mehr immer zuerst.
+- Seiten 2–5, fachlich: Ehefrau um 110 n. Chr. nicht unter der Gewalt des Mannes (Ehe sine manu) → Text und Schaubild geändert; plēbs = Stand der Plebejer, nicht „einfaches Volk“; „Sklaverei ist heute überall verboten“; Reihenfolge im Bad; IIII als häufigere antike Form; Abziehregel als heutige Regel; C und M nur „erinnern an“ centum und mīlle; Getreide vom Kaiser ergänzt; kleinere Genauigkeiten (meist vier Pferde, fast alle Menschen, viele Römer).
+- Ganze App, Lernenden-Check: Geschichte über zwei Tage ohne lose Fäden (kein Circus-Besuch versprochen, Spiele „in ein paar Tagen“, Valerias Vater wartet vor der Tür statt drinnen zu reden, „späteres Kapitel“ statt „3. Kapitel“); Caecilia als Frau und Mutter eingeführt; „Gewalt“, „Senator“, „Stände“, Trajan erklärt; Hausplan-Nummern wachsen wie beim Stadtplan; Schritt „Sorgen erzählen“ im Text; mehr gezielte Fehlermeldungen in Lücken- und Schreibaufgaben.
+- Grenzen der Laufzeit, nicht änderbar: Zuordnung und Reihenfolge melden nur „n von m richtig“; Richtig/falsch zeigt bei falscher Antwort nur den Hinweis. Die KI-Tutor-Auswahlliste ragt geschlossen bis 373 px, geöffnet passt sie (Prüfer-Befund, unsichtbar im geschlossenen Zustand).
 
 ## Explore
 
@@ -239,10 +246,10 @@ Lernende im 1. und 2. Lateinjahr begleiten die (erfundene) Familie des Mārcus C
 - [x] (skipped: doppelt: von Hand eingetragen, ersetzt durch die Seitenaufgabe aus plan add) Seite `familie/familia` mit familia-Schaubild und Hausplan 1.
 - [x] (skipped: doppelt: von Hand eingetragen, ersetzt durch die Seitenaufgabe aus plan add) Seite `familie/patron` mit Hausplan 2 und Kapitel-Rückblick.
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
       fixed.
 
 ## Commit
