@@ -1,0 +1,188 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Patron und Klient
+description: "Warum jeden Morgen Besucher zu Mārcus kamen: patrōnus und cliēns, und was die Stände der Patrizier und Plebejer waren."
+competencies: [patrone-und-klienten]
+blocks:
+  - type: section
+    id: einstieg
+    title: Besuch am frühen Morgen
+    blocks:
+      - type: figure
+        image: images/szene-patron.svg
+        alt: In einer Halle mit Wasserbecken steht Mārcus in weißer Toga. Sextus in brauner Tunika und Schürze gibt ihm die Hand. Hinten warten zwei weitere Männer.
+        caption: Sextus Valerius begrüßt Mārcus Cornēlius im ātrium. Andere Besucher warten.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Jeden Morgen kommen Männer ins Haus der Cornēlier, auch Valerias Vater *Sextus Valerius*. Er ist Bäcker
+          und gehört zum einfachen Volk Roms. Sextus ist ein *cliēns* von Mārcus, Mārcus ist sein *patrōnus*.
+
+          **Auf dieser Seite lernst du**, was patrōnus und cliēns einander gaben und was die Stände der Patrizier
+          und Plebejer waren.
+      - type: single-choice
+        id: patron-einstieg
+        text: Heute ist ein Klient der Kunde eines Anwalts. Was meinst du – was war ein cliēns in Rom?
+        options:
+          - text: Ein Kunde, der im Laden einkauft
+            correct: false
+            info: Das Wort klingt so, aber ein cliēns kaufte nichts. Er stand in einem Treueverhältnis zu einem mächtigen Mann.
+          - text: Ein Sklave des Hauses
+            correct: false
+            info: Ein cliēns war frei. Er wohnte in seinem eigenen Zuhause und kam nur zu Besuch.
+          - text: Ein freier Mann, der Schutz bekam und dafür treu war
+            correct: true
+            info: Der cliēns bekam Schutz und Hilfe von seinem patrōnus und unterstützte ihn dafür.
+        explanation: Ein cliēns war ein Schützling. Er bekam Hilfe und war seinem patrōnus dafür treu.
+
+  - type: section
+    id: erklaerung
+    title: Geben und Nehmen
+    blocks:
+      - type: text
+        text: |
+          Der Morgenbesuch heißt *salūtātiō*. Die Klienten warten früh vor der Tür. Dann empfängt Mārcus sie im
+          ātrium, vor seinem Arbeitszimmer, dem *tablīnum*. Der Hausplan wächst um diesen Raum.
+      - type: labelled-figure
+        image: images/hausplan-2.svg
+        alt: "Hausplan der domus von oben, jetzt mit dem tablīnum. 1 Eingang unten, davor Punkte für wartende Klienten. 2 ātrium in der Mitte. 3 impluvium. 4 tablīnum, ein Raum oben in der Mitte, hinter dem ātrium."
+        caption: Der Hausplan, Teil 2. Neu ist das tablīnum. Die Punkte vor dem Eingang sind wartende Klienten.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+        labels:
+          - { x: 50, y: 88, text: Eingang }
+          - { x: 50, y: 37, text: ātrium }
+          - { x: 50, y: 52, text: impluvium }
+          - { x: 50, y: 18, text: tablīnum (Arbeitszimmer) }
+      - type: table
+        caption: Was patrōnus und cliēns einander gaben
+        header: [Der patrōnus gibt, Der cliēns gibt]
+        rows:
+          - [Hilfe vor Gericht, Begrüßung am Morgen]
+          - [Geld oder Essen in der Not, Begleitung aufs Forum]
+          - [Einladungen zum Essen, Unterstützung in der Öffentlichkeit]
+      - type: text
+        text: |
+          Je mehr Klienten einen Mann begleiteten, desto angesehener war er. Das Verhältnis ging oft vom Vater auf
+          den Sohn über.
+
+          **Die Stände:** In der frühen Zeit Roms gab es zwei Stände. Die *patriciī* waren alte Adelsfamilien, die
+          *plēbs* waren alle anderen Bürger. Um 110 n. Chr. war dieser Unterschied kaum noch wichtig. Mehr zählte,
+          wie reich jemand war. Die Cornēlier sind eine reiche, vornehme Familie, deren Vorfahren Patrizier waren.
+          Mārcus ist Senator.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Nicht alle einfachen Bürger waren arm, und nicht alle Reichen stammten aus altem Adel.
+              **patrōnus** und **cliēns** halfen einander: Schutz gegen Treue.
+
+  - type: section
+    id: damals-heute
+    title: Damals und heute
+    blocks:
+      - type: table
+        caption: Hilfe in Rom und heute
+        header: [Rom um 110 n. Chr., Heute]
+        rows:
+          - [Der patrōnus hilft vor Gericht, Ein Anwalt hilft gegen Geld]
+          - [Der patrōnus hilft in der Not, Der Staat hilft mit Sozialhilfe]
+          - [Der cliēns begrüßt ihn jeden Morgen, Niemand muss so einen Besuch machen]
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Patron und Klient
+        languages: { source: de, target: la }
+        entries:
+          - { target: patrōnus, source: "Schutzherr, Patron", gender: m }
+          - { target: cliēns, source: "Schützling, Klient", gender: m }
+          - { target: salūtātiō, source: Morgenbegrüßung, gender: f }
+          - { target: tablīnum, source: Arbeitszimmer des Hausherrn, gender: n }
+          - { target: patriciī, source: Patrizier (alter Adel), gender: m, note: Mehrzahl }
+          - { target: plēbs, source: das einfache Volk, gender: f }
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: patron-begriffe
+        text: Welches deutsche Wort passt zum lateinischen?
+        pairs:
+          - { left: patrōnus, right: Schutzherr }
+          - { left: cliēns, right: Schützling }
+          - { left: salūtātiō, right: Morgenbegrüßung }
+          - { left: tablīnum, right: Arbeitszimmer }
+          - { left: plēbs, right: das einfache Volk }
+        explanation: "patrōnus = Schutzherr, cliēns = Schützling, salūtātiō = Morgenbegrüßung, tablīnum = Arbeitszimmer, plēbs = das einfache Volk."
+      - type: multiple-choice
+        id: patron-geben
+        text: Was bekam ein cliēns von seinem patrōnus? Wähle alle passenden.
+        options:
+          - text: Hilfe vor Gericht
+            correct: true
+            info: Der patrōnus half seinem cliēns, wenn er vor Gericht musste.
+          - text: Begleitung aufs Forum
+            correct: false
+            info: Das war umgekehrt. Der cliēns begleitete seinen patrōnus.
+          - text: Geld oder Essen in der Not
+            correct: true
+            info: In der Not half der patrōnus mit Geld oder Essen.
+          - text: Eine Begrüßung am Morgen
+            correct: false
+            info: Das war umgekehrt. Der cliēns kam morgens zur salūtātiō.
+        explanation: Der patrōnus gab Schutz und Hilfe, der cliēns gab Treue, Begrüßung und Begleitung.
+      - type: ordering
+        id: patron-morgen
+        text: Bringe den Morgen von Sextus in die richtige Reihenfolge.
+        items:
+          - Früh vor der Tür der Cornēlier warten
+          - Im ātrium Mārcus begrüßen
+          - Mārcus von seinen Sorgen erzählen
+          - Mārcus aufs Forum begleiten
+        explanation: Erst warten die Klienten, dann begrüßt Mārcus sie im ātrium. Danach begleiten sie ihn aufs Forum.
+      - type: language-task
+        id: patron-luecken
+        languages: { source: de, target: la }
+        mode: gap
+        task: "Setze das lateinische Wort ein. Längezeichen (ā, ē …) musst du nicht schreiben."
+        form: { accents: ok, case: ok }
+        items:
+          - cue: Morgenbegrüßung
+            target: Jeden Morgen geht Sextus zur [salūtātiō].
+          - cue: Schutzherr
+            target: Mārcus ist sein [patrōnus].
+            mistakes:
+              - answer: cliens
+                message: Der cliēns ist der Schützling. Gesucht ist der Schutzherr.
+          - cue: Arbeitszimmer
+            target: Hinter dem ātrium liegt das [tablīnum].
+        explanation: "salūtātiō = Morgenbegrüßung, patrōnus = Schutzherr, tablīnum = Arbeitszimmer."
+      - type: true-false
+        id: patron-arm
+        text: Alle Bürger aus dem einfachen Volk waren arm.
+        answer: false
+        hint: Lies im Kasten „Merke“ nach.
+        explanation: Nicht alle einfachen Bürger waren arm. Manche wurden zum Beispiel durch Handel reich.
+      - type: single-choice
+        id: patron-staende
+        text: Was stimmt über die Stände um 110 n. Chr.?
+        options:
+          - text: Nur Patrizier durften reich sein.
+            correct: false
+            info: Auch Familien aus der plēbs konnten reich werden.
+          - text: Der Unterschied zwischen Patriziern und Plebejern war kaum noch wichtig.
+            correct: true
+            info: Um 110 n. Chr. zählte vor allem, wie reich jemand war.
+          - text: Plebejer durften nicht in die Thermen.
+            correct: false
+            info: Die Thermen waren für fast alle da, auch für das einfache Volk.
+        explanation: Die alten Stände stammten aus der frühen Zeit Roms. Um 110 n. Chr. zählte vor allem Reichtum.
+      - type: text
+        text: |
+          **Das kannst du jetzt:** Du weißt, wer zur römischen familia gehörte und was patrōnus und cliēns einander
+          gaben. Wie Lūcius und Cornēlia lernen und wie Syrus lebt, erzählt ein späteres Kapitel.

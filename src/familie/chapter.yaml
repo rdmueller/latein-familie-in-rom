@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wer gehört zur Familie?
 summary: Im Haus der Cornēlier – wer zur römischen familia gehörte und wer jeden Morgen zu Besuch kam.
-pages: [familia]
+pages: [familia, patron]

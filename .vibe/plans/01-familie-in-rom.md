@@ -232,7 +232,7 @@ Lernende im 1. und 2. Lateinjahr begleiten die (erfundene) Familie des Mārcus C
 - [x] Seite tag-in-rom/zahlen bauen: Bögen-SVG, Datendatei zahlen.yaml mit generated-Übung, Subtraktionsregel und Grenzen.
 - [x] Seite tag-in-rom/alltag bauen: Stadtplan 2 mit Thermen, Thermen, Circus, Gladiatoren, Kapitel-Rückblick.
 - [x] Seite familie/familia bauen: familia-Schaubild, Hausplan 1, Vergleich mit Familien heute.
-- [ ] Seite familie/patron bauen: Hausplan 2, salutatio, Patron und Klient, Stände, Kapitel-Rückblick.
+- [x] Seite familie/patron bauen: Hausplan 2, salutatio, Patron und Klient, Stände, Kapitel-Rückblick.
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [ ] Seite `tag-in-rom/zahlen` mit Bögen-SVG und Datendatei `zahlen.yaml` (generated).
 - [ ] Seite `tag-in-rom/alltag` mit Stadtplan 2 (Thermen) und Kapitel-Rückblick.

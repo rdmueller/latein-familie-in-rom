@@ -17,5 +17,5 @@
   <rect x="80" y="40" width="480" height="130" fill="#e3d7bf" stroke="#7a5230" stroke-width="3"/>
   <rect x="250" y="80" width="140" height="90" fill="#e8c39e" stroke="#7a5230" stroke-width="4"/>
   <!-- wartende Klienten vor der Tür -->
-  <g fill="#8b5a2b" stroke="#333" stroke-width="2"><circle cx="230" cy="580" r="11"/><circle cx="262" cy="584" r="11"/><circle cx="378" cy="584" r="11"/><circle cx="410" cy="580" r="11"/><circle cx="442" cy="584" r="11"/></g>
+  <g fill="#8b5a2b" stroke="#333" stroke-width="2"><circle cx="150" cy="580" r="11"/><circle cx="182" cy="584" r="11"/><circle cx="214" cy="580" r="11"/><circle cx="246" cy="584" r="11"/><circle cx="278" cy="580" r="11"/></g>
 </svg>
