@@ -87,6 +87,11 @@ keine Zahlen. Rollen von Alter und Geschlecht historisch einordnen, nicht werten
 - „Amphitheater“ / *Amphitheātrum Flāvium* für das Bauwerk; „Kolosseum“ nur als heutiger Name, mit Hinweis, dass
   der Name aus dem Mittelalter stammt.
 - „Stadtplan“, „Hausplan“, „Familie des Mārcus Cornēlius“ – überall gleich.
+- Im deutschen Text deutsche Namen: Kapitol, Palatin, Forum Romanum (ohne Längezeichen), Tiber, Jupiter (nicht
+  „Iuppiter“: wird als „luppiter“ gelesen). Lateinisch mit Längezeichen nur in Klammern, im Wortblock und kursiv.
+- Forum um 110 n. Chr.: „Läden, Gerichte, Tempel, Reden an das Volk“ – nicht „Markt“ für Großhandel und nicht
+  „Versammlungen“ (beides republikanisch, fachliche Prüfung).
+- „n. Chr.“ beim ersten Vorkommen erklären: „(nach Christi Geburt)“.
 - Jedes lateinische Wort hat in der ganzen App genau eine Bedeutung:
 
 | Latein | Bedeutung |
@@ -97,7 +102,7 @@ keine Zahlen. Rollen von Alter und Geschlecht historisch einordnen, nicht werten
 | Capitōlium | Kapitol |
 | Palātium | Palatin |
 | Circus Maximus | Circus Maximus (Rennbahn) |
-| Amphitheātrum Flāvium | Amphitheater (Kolosseum) |
+| Amphitheātrum Flāvium | Amphitheater (heute: Kolosseum) |
 | Tiberis | Tiber |
 | thermae | Thermen, Badeanlage |
 | caldārium | Heißbad |
@@ -207,3 +212,11 @@ keine Zahlen. Rollen von Alter und Geschlecht historisch einordnen, nicht werten
 9. Jedes lateinische Wort hat in der ganzen App eine Bedeutung.
 10. SVG-Schrift bei 640 px Breite mindestens 24; Legende unten links.
 11. Zuordnung und Reihenfolge melden nur „n von m richtig“: die `explanation` erklärt jede Paarung.
+
+Aus den Prüfungen dieser App:
+
+12. Richtige Option nicht immer an erster Stelle: Die Laufzeit mischt Einzelauswahl nicht.
+13. Ein Bild erklärt jede Form und Farbe im Text oder in der Bildunterschrift (Lernenden-Check Seite 1).
+14. Eine Planaufgabe fragt nicht, was die Form schon verrät (lange Bahn = Circus), sondern verlangt Wissen aus dem Text.
+15. Wörter wie „Versammlungen“, „Amtssitz“, „Staatsoberhaupt“ sind für Klasse 6 zu schwer; einfache Wörter nehmen.
+16. Die Bedeutung im Wortblock widerspricht keiner Aufgabe („Amphitheater (heute: Kolosseum)“).
